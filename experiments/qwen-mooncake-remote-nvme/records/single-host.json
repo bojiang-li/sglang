@@ -1,0 +1,415 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "engine_source": "4b706f8fa5331c877f01b5597614558cef511ad7",
+  "prefetch": "off",
+  "mha_adapter": "sgl-project/sglang#49713@35d15eea5f773283b76c1bc91218917c96c41116 (two production pool files)",
+  "runs": [
+    {
+      "stage": "before_restart",
+      "elapsed_s": 4.807708894997631,
+      "text": " The code written on the blue door is",
+      "tokens": [
+        576,
+        2038,
+        5326,
+        389,
+        279,
+        6303,
+        6006,
+        374
+      ],
+      "prompt_tokens": 129,
+      "cached_tokens": 0,
+      "cached_tokens_details": null,
+      "finish": {
+        "type": "length",
+        "length": 8,
+        "ignored_stop": null
+      },
+      "metrics": [
+        "sglang:linker_offloads_in_flight{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_offload_duration_seconds_sum{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 0.49474691200157395",
+        "sglang:linker_offload_duration_seconds_count{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 1.0",
+        "sglang:linker_load_tokens_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",mode=\"layer_wise\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_load_tokens_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",mode=\"prefetch\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_failures_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",stage=\"lookup\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_failures_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",stage=\"load\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_failures_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",stage=\"offload\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_prefetch_requests_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",outcome=\"published\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_prefetch_requests_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",outcome=\"stopped\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_prefetch_requests_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",outcome=\"rejected\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_prefetch_requests_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",outcome=\"released\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_prefetch_requests_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",outcome=\"failed\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_lookup_tokens_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 256.0",
+        "sglang:linker_offload_tokens_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 128.0"
+      ]
+    },
+    {
+      "stage": "after_restart",
+      "elapsed_s": 3.9186641899977985,
+      "text": " The code written on the blue door is",
+      "tokens": [
+        576,
+        2038,
+        5326,
+        389,
+        279,
+        6303,
+        6006,
+        374
+      ],
+      "prompt_tokens": 129,
+      "cached_tokens": 128,
+      "cached_tokens_details": {
+        "device": 0,
+        "host": 0,
+        "storage": 128
+      },
+      "finish": {
+        "type": "length",
+        "length": 8,
+        "ignored_stop": null
+      },
+      "metrics": [
+        "sglang:linker_offloads_in_flight{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_forward_wait_seconds_sum{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 0.02222292800070136",
+        "sglang:linker_forward_wait_seconds_count{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 1.0",
+        "sglang:linker_finish_wait_seconds_sum{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 0.00024582500191172585",
+        "sglang:linker_finish_wait_seconds_count{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 1.0",
+        "sglang:linker_offload_duration_seconds_sum{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 0.004381488000944955",
+        "sglang:linker_offload_duration_seconds_count{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 1.0",
+        "sglang:linker_load_tokens_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",mode=\"layer_wise\",pp_rank=\"0\",tp_rank=\"0\"} 128.0",
+        "sglang:linker_load_tokens_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",mode=\"prefetch\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_failures_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",stage=\"lookup\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_failures_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",stage=\"load\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_failures_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",stage=\"offload\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_prefetch_requests_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",outcome=\"published\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_prefetch_requests_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",outcome=\"stopped\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_prefetch_requests_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",outcome=\"rejected\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_prefetch_requests_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",outcome=\"released\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_prefetch_requests_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",outcome=\"failed\",pp_rank=\"0\",tp_rank=\"0\"} 0.0",
+        "sglang:linker_lookup_tokens_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 256.0",
+        "sglang:linker_hit_tokens_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 256.0",
+        "sglang:linker_offload_tokens_total{cache_type=\"UnifiedRadixCache\",dp_rank=\"0\",pp_rank=\"0\",tp_rank=\"0\"} 128.0",
+        "sglang:cached_tokens_total{cache_source=\"storage\",engine_type=\"unified\",model_name=\"Qwen3-0.6B\"} 128.0"
+      ]
+    }
+  ],
+  "isolation": "independent serving containers with private IPC and a shared loopback network with a separate persistent provider",
+  "first_start_s": 42.77452285099935,
+  "stored_keys": {
+    "-model_7a9e4de757ea2f9289d3c998ce931d7f6f9dddef2e5368553609bd6c7111493a_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_6636788e50af0e936e216913e1900d8b8a43146bea002ea8e70af320b3e0c25d_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_8df53aaba3ebde6dd9e72ce251176c1e0ed13d500a6d5f35d2be3f65b2762d6d_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_75c033c4fd09af7d68612ddb0567c162788e92250cbd81a000a84bfe1721524f_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_4e26fdedc4bf3404def1d510ec99614bf63048d7b1ff2bb70e02f3e0936bdab2_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_f6b96ee899e6b037ffd206831800379d21c2cc21ce4372cbbc3a476d3cc9e21b_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_c81e312ef49e6bdba23f7f34a4c9d27753c58b3540b4ef39a1144475dfa40f83_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_2c3485896d4e26da4cee199fc5cd0594b86f62f9cf5547ca39aa08e987be271a_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ]
+  },
+  "keys_after_first_container_exit": {
+    "-model_7a9e4de757ea2f9289d3c998ce931d7f6f9dddef2e5368553609bd6c7111493a_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_6636788e50af0e936e216913e1900d8b8a43146bea002ea8e70af320b3e0c25d_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_8df53aaba3ebde6dd9e72ce251176c1e0ed13d500a6d5f35d2be3f65b2762d6d_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_75c033c4fd09af7d68612ddb0567c162788e92250cbd81a000a84bfe1721524f_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_4e26fdedc4bf3404def1d510ec99614bf63048d7b1ff2bb70e02f3e0936bdab2_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_f6b96ee899e6b037ffd206831800379d21c2cc21ce4372cbbc3a476d3cc9e21b_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_c81e312ef49e6bdba23f7f34a4c9d27753c58b3540b4ef39a1144475dfa40f83_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_2c3485896d4e26da4cee199fc5cd0594b86f62f9cf5547ca39aa08e987be271a_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ]
+  },
+  "pressure": [
+    {
+      "accepted": 16,
+      "attempted": 16
+    },
+    {
+      "accepted": 16,
+      "attempted": 16
+    }
+  ],
+  "after_pressure": {
+    "-model_7a9e4de757ea2f9289d3c998ce931d7f6f9dddef2e5368553609bd6c7111493a_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ],
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_6636788e50af0e936e216913e1900d8b8a43146bea002ea8e70af320b3e0c25d_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ],
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_8df53aaba3ebde6dd9e72ce251176c1e0ed13d500a6d5f35d2be3f65b2762d6d_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ],
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_75c033c4fd09af7d68612ddb0567c162788e92250cbd81a000a84bfe1721524f_tp0_cp0_pp0_k": [
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_4e26fdedc4bf3404def1d510ec99614bf63048d7b1ff2bb70e02f3e0936bdab2_tp0_cp0_pp0_k": [
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_f6b96ee899e6b037ffd206831800379d21c2cc21ce4372cbbc3a476d3cc9e21b_tp0_cp0_pp0_k": [
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_c81e312ef49e6bdba23f7f34a4c9d27753c58b3540b4ef39a1144475dfa40f83_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ],
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_2c3485896d4e26da4cee199fc5cd0594b86f62f9cf5547ca39aa08e987be271a_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ]
+  },
+  "second_start_s": 48.293861062997166,
+  "before_second_request": {
+    "-model_7a9e4de757ea2f9289d3c998ce931d7f6f9dddef2e5368553609bd6c7111493a_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ],
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_6636788e50af0e936e216913e1900d8b8a43146bea002ea8e70af320b3e0c25d_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ],
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_8df53aaba3ebde6dd9e72ce251176c1e0ed13d500a6d5f35d2be3f65b2762d6d_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ],
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_75c033c4fd09af7d68612ddb0567c162788e92250cbd81a000a84bfe1721524f_tp0_cp0_pp0_k": [
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_4e26fdedc4bf3404def1d510ec99614bf63048d7b1ff2bb70e02f3e0936bdab2_tp0_cp0_pp0_k": [
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_f6b96ee899e6b037ffd206831800379d21c2cc21ce4372cbbc3a476d3cc9e21b_tp0_cp0_pp0_k": [
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_c81e312ef49e6bdba23f7f34a4c9d27753c58b3540b4ef39a1144475dfa40f83_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ],
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_2c3485896d4e26da4cee199fc5cd0594b86f62f9cf5547ca39aa08e987be271a_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ]
+  },
+  "same_tokens": true,
+  "cold_pages_at_admission": 3,
+  "after_second_request": {
+    "-model_7a9e4de757ea2f9289d3c998ce931d7f6f9dddef2e5368553609bd6c7111493a_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ],
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_6636788e50af0e936e216913e1900d8b8a43146bea002ea8e70af320b3e0c25d_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ],
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_8df53aaba3ebde6dd9e72ce251176c1e0ed13d500a6d5f35d2be3f65b2762d6d_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ],
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_75c033c4fd09af7d68612ddb0567c162788e92250cbd81a000a84bfe1721524f_tp0_cp0_pp0_k": [
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_4e26fdedc4bf3404def1d510ec99614bf63048d7b1ff2bb70e02f3e0936bdab2_tp0_cp0_pp0_k": [
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_f6b96ee899e6b037ffd206831800379d21c2cc21ce4372cbbc3a476d3cc9e21b_tp0_cp0_pp0_k": [
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_c81e312ef49e6bdba23f7f34a4c9d27753c58b3540b4ef39a1144475dfa40f83_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ],
+      [
+        "LOCAL_DISK",
+        "COMPLETE"
+      ]
+    ],
+    "-model_2c3485896d4e26da4cee199fc5cd0594b86f62f9cf5547ca39aa08e987be271a_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ]
+  },
+  "nvme_files_bytes": 46407049,
+  "independent_containers": true,
+  "independent_processes": true
+}

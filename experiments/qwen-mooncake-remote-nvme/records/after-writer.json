@@ -1,0 +1,90 @@
+{
+  "objects": {
+    "-model_7a9e4de757ea2f9289d3c998ce931d7f6f9dddef2e5368553609bd6c7111493a_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_6636788e50af0e936e216913e1900d8b8a43146bea002ea8e70af320b3e0c25d_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_8df53aaba3ebde6dd9e72ce251176c1e0ed13d500a6d5f35d2be3f65b2762d6d_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_75c033c4fd09af7d68612ddb0567c162788e92250cbd81a000a84bfe1721524f_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_4e26fdedc4bf3404def1d510ec99614bf63048d7b1ff2bb70e02f3e0936bdab2_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_f6b96ee899e6b037ffd206831800379d21c2cc21ce4372cbbc3a476d3cc9e21b_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_c81e312ef49e6bdba23f7f34a4c9d27753c58b3540b4ef39a1144475dfa40f83_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ],
+    "-model_2c3485896d4e26da4cee199fc5cd0594b86f62f9cf5547ca39aa08e987be271a_tp0_cp0_pp0_k": [
+      [
+        "MEMORY",
+        "COMPLETE"
+      ]
+    ]
+  },
+  "metrics": {
+    "master_total_capacity_bytes": 50331648.0,
+    "master_total_nof_capacity_bytes": 0.0,
+    "master_total_file_capacity_bytes": 2199023255552.0,
+    "master_dfs_total_capacity_bytes": 0.0,
+    "master_mount_segment_requests_total": 1.0,
+    "master_mount_segment_failures_total": 0.0,
+    "master_unmount_segment_requests_total": 0.0,
+    "master_unmount_segment_failures_total": 0.0,
+    "master_remount_segment_requests_total": 1.0,
+    "master_remount_segment_failures_total": 0.0,
+    "master_evicted_key_count": 0.0,
+    "master_evicted_size_bytes": 0.0,
+    "master_promotion_in_flight": 0.0,
+    "master_promotion_admitted_total": 0.0,
+    "master_promotion_completed_total": 0.0,
+    "master_promotion_completed_bytes_total": 0.0,
+    "master_promotion_expired_total": 0.0,
+    "master_promotion_failed_total": 0.0,
+    "master_promotion_cancelled_total": 0.0,
+    "master_promotion_rejected_frequency_total": 0.0,
+    "master_promotion_rejected_watermark_total": 0.0,
+    "master_promotion_rejected_cap_total": 0.0,
+    "master_promotion_candidate_recorded_total": 0.0,
+    "master_promotion_candidate_admitted_total": 0.0,
+    "master_promotion_candidate_admission_rejected_total": 0.0,
+    "master_promotion_candidate_expired_evaluated_total": 0.0,
+    "master_promotion_candidate_expired_unevaluated_total": 0.0,
+    "master_promotion_candidate_dropped_limit_total": 0.0
+  },
+  "network_bytes_rx_tx": {
+    "eth0": [
+      14763775,
+      71629
+    ]
+  },
+  "file_bytes": 0,
+  "native_offload_rpc_reads": 0
+}
