@@ -15,6 +15,7 @@ import torch
 
 from sglang.srt.environ import envs
 from sglang.srt.mem_cache.hicache_storage import (
+    STORAGE_BATCH_SIZE,
     HiCacheStorage,
     HiCacheStorageConfig,
     HiCacheStorageExtraInfo,
@@ -1466,6 +1467,7 @@ class MooncakeStore(HiCacheStorage, MooncakeBaseStore):
         transfers: List[PoolTransfer],
         is_set: bool,
         session_id: Optional[str] = None,
+        backup_span_hashes: Optional[List[str]] = None,
     ):
         # Expand every pool first so one logical operation becomes one Mooncake
         # RPC rather than one RPC per hybrid-cache component.
@@ -1475,6 +1477,17 @@ class MooncakeStore(HiCacheStorage, MooncakeBaseStore):
         all_sizes = []
         all_group_ids = []
         buffer_requests = []
+        affinity_ids = None
+        batch_anchors = {}
+        if is_set and self.colocate_write_batches and transfers:
+            affinity_ids = []
+            fallback_anchor = self._tag_keys(transfers[0].keys[:1])[0]
+            # Primary KV is written in fixed-size chunks. Window and block-group
+            # sidecars can reference only some of the hashes in those chunks.
+            span = backup_span_hashes or []
+            for start in range(0, len(span), STORAGE_BATCH_SIZE):
+                batch = span[start : start + STORAGE_BATCH_SIZE]
+                batch_anchors.update(dict.fromkeys(batch, self._tag_keys(batch[:1])[0]))
         for transfer in transfers:
             host_pool = self.registered_pools.get(transfer.name)
             keys = transfer.keys
@@ -1492,6 +1505,10 @@ class MooncakeStore(HiCacheStorage, MooncakeBaseStore):
             key_strs = self._tag_keys(key_strs)
             start = len(all_key_strs)
             all_key_strs.extend(key_strs)
+            if affinity_ids is not None:
+                for key in keys:
+                    anchor = batch_anchors.get(key, fallback_anchor)
+                    affinity_ids.extend([anchor] * key_multiplier)
             buffer_requests.append(
                 (host_pool, host_indices, key_strs, key_multiplier, start)
             )
@@ -1505,13 +1522,6 @@ class MooncakeStore(HiCacheStorage, MooncakeBaseStore):
             return {}
 
         exist_result = self._batch_exist(all_key_strs) if is_set else None
-        # Every rank and pool sees the same first page, so the whole write
-        # batch shares one placement affinity.
-        placement_affinity_id = (
-            self._tag_keys(transfers[0].keys)[0]
-            if is_set and self.colocate_write_batches
-            else None
-        )
         for host_pool, host_indices, key_strs, key_multiplier, start in buffer_requests:
             pool_ptrs, pool_sizes = self._build_pool_buffer_meta(
                 host_pool=host_pool,
@@ -1553,7 +1563,11 @@ class MooncakeStore(HiCacheStorage, MooncakeBaseStore):
                         if session_id and self._supports_session_ids
                         else None
                     ),
-                    placement_affinity_id=placement_affinity_id,
+                    placement_affinity_ids=(
+                        [affinity_ids[i] for i in missing_idx]
+                        if affinity_ids is not None
+                        else None
+                    ),
                 )
                 for i, res in zip(missing_idx, put_results):
                     io_results[i] = res
@@ -1642,7 +1656,12 @@ class MooncakeStore(HiCacheStorage, MooncakeBaseStore):
             session_id = (
                 (extra_info.extra_info or {}).get("session_id") if extra_info else None
             )
-            return self._batch_io_v2(transfers, is_set=True, session_id=session_id)
+            return self._batch_io_v2(
+                transfers,
+                is_set=True,
+                session_id=session_id,
+                backup_span_hashes=getattr(extra_info, "backup_span_hashes", None),
+            )
 
     def _get_mha_split_heads_buffer_meta(self, keys, indices):
         ptr_list, element_size_list = (
@@ -1869,8 +1888,10 @@ class MooncakeStore(HiCacheStorage, MooncakeBaseStore):
                     set_buffer_ptrs,
                     set_buffer_sizes,
                     self._filter_group_ids(group_ids, set_indices),
-                    placement_affinity_id=(
-                        keys[0] if self.colocate_write_batches else None
+                    placement_affinity_ids=(
+                        [keys[0]] * len(set_keys)
+                        if self.colocate_write_batches
+                        else None
                     ),
                 )
                 end_time = time.perf_counter()
@@ -2064,7 +2085,7 @@ class MooncakeStore(HiCacheStorage, MooncakeBaseStore):
         buffer_sizes: List[Any],
         group_ids: Optional[List[str]] = None,
         session_ids: Optional[List[str]] = None,
-        placement_affinity_id: Optional[str] = None,
+        placement_affinity_ids: Optional[List[str]] = None,
     ) -> List[int]:
         config = None
         if self._can_use_group_semantics() and group_ids is not None:
@@ -2078,9 +2099,9 @@ class MooncakeStore(HiCacheStorage, MooncakeBaseStore):
         if session_ids is not None:
             config = config or self._replicate_config_cls()
             config.session_ids = session_ids
-        if placement_affinity_id is not None:
+        if placement_affinity_ids is not None:
             config = config or self._replicate_config_cls()
-            config.placement_affinity_ids = [placement_affinity_id] * len(key_strs)
+            config.placement_affinity_ids = placement_affinity_ids
 
         if self._uses_multi_buffer(buffer_ptrs):
             config = config or self._replicate_config_cls()

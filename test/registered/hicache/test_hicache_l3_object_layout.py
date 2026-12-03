@@ -23,6 +23,8 @@ from sglang.srt.managers.io_struct import GetHiCacheL3LayoutReq
 from sglang.srt.managers.scheduler import Scheduler
 from sglang.srt.managers.tokenizer_control_mixin import TokenizerControlMixin
 from sglang.srt.mem_cache.hicache_storage import (
+    STORAGE_BATCH_SIZE,
+    HiCacheStorageExtraInfo,
     PoolHitPolicy,
     PoolName,
     PoolTransfer,
@@ -148,7 +150,7 @@ class TestHiCacheL3ObjectLayout(CustomTestCase):
             sizes,
             group_ids,
             session_ids=None,
-            placement_affinity_id=None,
+            placement_affinity_ids=None,
         ):
             written.extend(keys)
             return [0] * len(keys)
@@ -174,6 +176,35 @@ class TestHiCacheL3ObjectLayout(CustomTestCase):
                 for pool in pools
                 for suffix in pool["suffixes"]
             ],
+        )
+
+    def test_sidecar_affinity_follows_primary_batches_for_missing_objects(self):
+        store = self._store(registered=(PoolName.MAMBA,))
+        store.colocate_write_batches = True
+        pool = store.registered_pools[PoolName.MAMBA]
+        pool.conv_buffer = [object()]
+        pool.temporal_state_elem_size = 1
+        pool.get_page_buffer_meta = self._host_pool(4).get_page_buffer_meta
+        hashes = [f"hash{i}" for i in range(STORAGE_BATCH_SIZE + 1)]
+        transfer = PoolTransfer(
+            name=PoolName.MAMBA,
+            keys=hashes[-2:],
+            host_indices=torch.arange(2 * pool.page_size),
+        )
+        info = HiCacheStorageExtraInfo()
+        info.backup_span_hashes = hashes
+        store._replicate_config_cls = SimpleNamespace
+        store.store = SimpleNamespace(
+            batch_is_exist=lambda keys: [1, 0, 0, 1],
+        )
+        with patch.object(
+            store.store, "batch_put_from", create=True, return_value=[0, 0]
+        ) as put:
+            results = store.batch_set_v2([transfer], extra_info=info)
+        self.assertEqual(results[PoolName.MAMBA], [True, True])
+        self.assertEqual(
+            put.call_args.args[3].placement_affinity_ids,
+            store._tag_keys([hashes[0], hashes[STORAGE_BATCH_SIZE]]),
         )
 
     def test_current_dsv4_pools_match_registered_write_objects(self):
@@ -217,7 +248,7 @@ class TestHiCacheL3ObjectLayout(CustomTestCase):
                     sizes,
                     group_ids,
                     session_ids=None,
-                    placement_affinity_id=None,
+                    placement_affinity_ids=None,
                 ):
                     written.extend(keys)
                     return [0] * len(keys)

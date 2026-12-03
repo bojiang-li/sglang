@@ -2086,6 +2086,7 @@ class HybridCacheController(BaseHiCacheController):
                 if self.storage_stop_event.is_set():
                     # Stopping: no new backend writes.
                     break
+                extra_info.backup_span_hashes = operation.hash_value
                 results.update(
                     self.storage_backend.batch_set_v2(transfers, extra_info=extra_info)
                 )

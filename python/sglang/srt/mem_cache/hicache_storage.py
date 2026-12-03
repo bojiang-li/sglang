@@ -124,6 +124,8 @@ class HiCacheStorageExtraInfo:
     # and other prefetches decide on each rank.
     # Decode-side lookups carry request_id "__storage_hit_query__".
     extra_info: Optional[dict] = None
+    # Full logical span of a hybrid backup. A trailing sidecar can hold only its tail.
+    backup_span_hashes: Optional[List[str]] = None
 
 
 class PoolName(str, Enum):
