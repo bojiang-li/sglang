@@ -1,0 +1,810 @@
+[
+  {
+    "mode": "upstream",
+    "case": "completion",
+    "status": 200,
+    "worker": [
+      {
+        "path": "/generate",
+        "keys": [
+          "input_ids",
+          "logprob_start_len",
+          "return_logprob",
+          "return_prompt_token_ids",
+          "return_text_in_logprobs",
+          "rid",
+          "routed_experts_start_len",
+          "sampling_params",
+          "stream",
+          "top_logprobs_num"
+        ],
+        "stream": false
+      }
+    ],
+    "code": null,
+    "output": {
+      "id": "2eecbe02405f460a8a8831f2bec4cd2f",
+      "object": "text_completion",
+      "created": 1796300715,
+      "model": "Qwen3-0.6B",
+      "choices": [
+        {
+          "index": 0,
+          "text": " one, one plus one",
+          "logprobs": null,
+          "finish_reason": "length",
+          "matched_stop": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4,
+        "total_tokens": 9,
+        "completion_tokens": 5,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "metadata": {
+        "weight_version": "default",
+        "weight_versions": [
+          {
+            "version": "default",
+            "start": 0,
+            "end": 5
+          }
+        ]
+      }
+    }
+  },
+  {
+    "mode": "upstream",
+    "case": "completion_details",
+    "status": 200,
+    "worker": [
+      {
+        "path": "/v1/completions",
+        "keys": [
+          "max_tokens",
+          "model",
+          "prompt",
+          "return_cached_tokens_details",
+          "rid",
+          "temperature"
+        ],
+        "stream": false
+      }
+    ],
+    "code": null,
+    "output": {
+      "id": "e3180bdf4dea410a9e2333be9c8a1e71",
+      "object": "text_completion",
+      "created": 1796300717,
+      "model": "Qwen3-0.6B",
+      "choices": [
+        {
+          "index": 0,
+          "text": " one, one plus one",
+          "logprobs": null,
+          "finish_reason": "length",
+          "matched_stop": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4,
+        "total_tokens": 9,
+        "completion_tokens": 5,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "metadata": {
+        "weight_version": "default",
+        "weight_versions": [
+          {
+            "version": "default",
+            "start": 0,
+            "end": 5
+          }
+        ]
+      },
+      "sglext": {
+        "cached_tokens_details": {
+          "device": 3,
+          "host": 0
+        }
+      }
+    }
+  },
+  {
+    "mode": "upstream",
+    "case": "chat",
+    "status": 200,
+    "worker": [
+      {
+        "path": "/v1/chat/completions",
+        "keys": [
+          "input_ids",
+          "max_tokens",
+          "messages",
+          "model",
+          "rid",
+          "temperature"
+        ],
+        "stream": false
+      }
+    ],
+    "code": null,
+    "output": {
+      "id": "07a65f1a7d2546c89c7c4ba0d0835d75",
+      "object": "chat.completion",
+      "created": 1796300719,
+      "model": "Qwen3-0.6B",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "<think>\nOkay, the",
+            "reasoning_content": null
+          },
+          "logprobs": null,
+          "finish_reason": "length",
+          "matched_stop": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 11,
+        "total_tokens": 16,
+        "completion_tokens": 5,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "metadata": {
+        "weight_version": "default",
+        "weight_versions": [
+          {
+            "version": "default",
+            "start": 0,
+            "end": 5
+          }
+        ]
+      }
+    }
+  },
+  {
+    "mode": "upstream",
+    "case": "messages",
+    "status": 200,
+    "worker": [
+      {
+        "path": "/v1/chat/completions",
+        "keys": [
+          "input_ids",
+          "max_tokens",
+          "messages",
+          "model",
+          "rid",
+          "stream"
+        ],
+        "stream": false
+      }
+    ],
+    "code": null,
+    "output": {
+      "id": "msg_287b32a096a94fce9452b5f9d1fb6549",
+      "type": "message",
+      "role": "assistant",
+      "model": "Qwen3-0.6B",
+      "content": [
+        {
+          "type": "text",
+          "text": "<think>\nOkay, the"
+        }
+      ],
+      "stop_reason": "max_tokens",
+      "stop_sequence": null,
+      "usage": {
+        "input_tokens": 11,
+        "output_tokens": 5,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      }
+    }
+  },
+  {
+    "mode": "upstream",
+    "case": "responses",
+    "status": 200,
+    "worker": [
+      {
+        "path": "/v1/chat/completions",
+        "keys": [
+          "input_ids",
+          "max_completion_tokens",
+          "messages",
+          "model",
+          "rid",
+          "stream"
+        ],
+        "stream": false
+      }
+    ],
+    "code": null,
+    "output": {
+      "id": "resp_640bc273e0bc4663852d335137c79dbc",
+      "object": "response",
+      "created_at": 1796300724,
+      "completed_at": null,
+      "status": "incomplete",
+      "error": null,
+      "incomplete_details": {
+        "reason": "max_output_tokens"
+      },
+      "model": "Qwen3-0.6B",
+      "output": [
+        {
+          "id": "msg_6bc0a4c0172645d0a04eee7c54b2996e",
+          "type": "message",
+          "role": "assistant",
+          "status": "incomplete",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "<think>\nOkay, the",
+              "annotations": [],
+              "logprobs": []
+            }
+          ]
+        }
+      ],
+      "usage": {
+        "input_tokens": 11,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 16
+      },
+      "instructions": null,
+      "max_output_tokens": 5,
+      "max_tool_calls": null,
+      "metadata": {},
+      "parallel_tool_calls": true,
+      "previous_response_id": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "service_tier": "default",
+      "store": false,
+      "temperature": null,
+      "text": {
+        "format": {
+          "type": "text"
+        }
+      },
+      "tool_choice": "auto",
+      "tools": [],
+      "top_logprobs": null,
+      "top_p": null,
+      "truncation": "disabled",
+      "user": null,
+      "background": false,
+      "prompt_cache_key": null,
+      "safety_identifier": null
+    }
+  },
+  {
+    "mode": "upstream",
+    "case": "completion_stream",
+    "status": 200,
+    "worker": [
+      {
+        "path": "/generate",
+        "keys": [
+          "input_ids",
+          "logprob_start_len",
+          "return_logprob",
+          "return_prompt_token_ids",
+          "return_text_in_logprobs",
+          "rid",
+          "routed_experts_start_len",
+          "sampling_params",
+          "stream",
+          "top_logprobs_num"
+        ],
+        "stream": true
+      }
+    ],
+    "code": null,
+    "output": {
+      "sse": "data: {\"id\":\"55b80307a829480f95b8021c5ce94daa\",\"object\":\"text_completion\",\"created\":1796300724,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" one\",\"logprobs\":null,\"finish_reason\":null,\"matched_stop\":null}],\"usage\":null}\n\ndata: {\"id\":\"55b80307a829480f95b8021c5ce94daa\",\"object\":\"text_completion\",\"created\":1796300724,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\",\",\"logprobs\":null,\"finish_reason\":null,\"matched_stop\":null}],\"usage\":null}\n\ndata: {\"id\":\"55b80307a829480f95b8021c5ce94daa\",\"object\":\"text_completion\",\"created\":1796300724,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" one\",\"logprobs\":null,\"finish_reason\":null,\"matched_stop\":null}],\"usage\":null}\n\ndata: {\"id\":\"55b80307a829480f95b8021c5ce94daa\",\"object\":\"text_completion\",\"created\":1796300724,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" plus\",\"logprobs\":null,\"finish_reason\":null,\"matched_stop\":null}],\"usage\":null}\n\ndata: {\"id\":\"55b80307a829480f95b8021c5ce94daa\",\"object\":\"text_completion\",\"created\":1796300724,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" one\",\"logprobs\":null,\"finish_reason\":\"length\",\"matched_stop\":null}],\"usage\":null}\n\ndata: [DONE]\n\n"
+    }
+  },
+  {
+    "mode": "ordinary",
+    "case": "completion",
+    "status": 200,
+    "worker": [
+      {
+        "path": "/generate",
+        "keys": [
+          "input_ids",
+          "logprob_start_len",
+          "return_logprob",
+          "return_prompt_token_ids",
+          "return_text_in_logprobs",
+          "rid",
+          "routed_experts_start_len",
+          "sampling_params",
+          "stream",
+          "top_logprobs_num"
+        ],
+        "stream": false
+      }
+    ],
+    "code": null,
+    "output": {
+      "id": "5f6cfd5d501d4d6b9ef5d13d1be0f034",
+      "object": "text_completion",
+      "created": 1796300735,
+      "model": "Qwen3-0.6B",
+      "choices": [
+        {
+          "index": 0,
+          "text": " one, one plus one",
+          "logprobs": null,
+          "finish_reason": "length",
+          "matched_stop": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4,
+        "total_tokens": 9,
+        "completion_tokens": 5,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "metadata": {
+        "weight_version": "default",
+        "weight_versions": [
+          {
+            "version": "default",
+            "start": 0,
+            "end": 5
+          }
+        ]
+      }
+    }
+  },
+  {
+    "mode": "ordinary",
+    "case": "completion_details",
+    "status": 200,
+    "worker": [
+      {
+        "path": "/v1/completions",
+        "keys": [
+          "max_tokens",
+          "model",
+          "prompt",
+          "return_cached_tokens_details",
+          "rid",
+          "temperature"
+        ],
+        "stream": false
+      }
+    ],
+    "code": null,
+    "output": {
+      "id": "66dfb15afaac412ebe46c3bb9b768012",
+      "object": "text_completion",
+      "created": 1796300737,
+      "model": "Qwen3-0.6B",
+      "choices": [
+        {
+          "index": 0,
+          "text": " one, one plus one",
+          "logprobs": null,
+          "finish_reason": "length",
+          "matched_stop": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4,
+        "total_tokens": 9,
+        "completion_tokens": 5,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "metadata": {
+        "weight_version": "default",
+        "weight_versions": [
+          {
+            "version": "default",
+            "start": 0,
+            "end": 5
+          }
+        ]
+      },
+      "sglext": {
+        "cached_tokens_details": {
+          "device": 3,
+          "host": 0
+        }
+      }
+    }
+  },
+  {
+    "mode": "ordinary",
+    "case": "chat",
+    "status": 200,
+    "worker": [
+      {
+        "path": "/v1/chat/completions",
+        "keys": [
+          "input_ids",
+          "max_tokens",
+          "messages",
+          "model",
+          "rid",
+          "temperature"
+        ],
+        "stream": false
+      }
+    ],
+    "code": null,
+    "output": {
+      "id": "d3533943bb4d4b28a34d9f30a0256fd7",
+      "object": "chat.completion",
+      "created": 1796300739,
+      "model": "Qwen3-0.6B",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "<think>\nOkay, the",
+            "reasoning_content": null
+          },
+          "logprobs": null,
+          "finish_reason": "length",
+          "matched_stop": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 11,
+        "total_tokens": 16,
+        "completion_tokens": 5,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "metadata": {
+        "weight_version": "default",
+        "weight_versions": [
+          {
+            "version": "default",
+            "start": 0,
+            "end": 5
+          }
+        ]
+      }
+    }
+  },
+  {
+    "mode": "ordinary",
+    "case": "messages",
+    "status": 200,
+    "worker": [
+      {
+        "path": "/v1/chat/completions",
+        "keys": [
+          "input_ids",
+          "max_tokens",
+          "messages",
+          "model",
+          "rid",
+          "stream"
+        ],
+        "stream": false
+      }
+    ],
+    "code": null,
+    "output": {
+      "id": "msg_911376e452744ef5899331f1c76c6d61",
+      "type": "message",
+      "role": "assistant",
+      "model": "Qwen3-0.6B",
+      "content": [
+        {
+          "type": "text",
+          "text": "<think>\nOkay, the"
+        }
+      ],
+      "stop_reason": "max_tokens",
+      "stop_sequence": null,
+      "usage": {
+        "input_tokens": 11,
+        "output_tokens": 5,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      }
+    }
+  },
+  {
+    "mode": "ordinary",
+    "case": "responses",
+    "status": 200,
+    "worker": [
+      {
+        "path": "/v1/chat/completions",
+        "keys": [
+          "input_ids",
+          "max_completion_tokens",
+          "messages",
+          "model",
+          "rid",
+          "stream"
+        ],
+        "stream": false
+      }
+    ],
+    "code": null,
+    "output": {
+      "id": "resp_516d165a83d14b30b3d7adec09946c41",
+      "object": "response",
+      "created_at": 1796300744,
+      "completed_at": null,
+      "status": "incomplete",
+      "error": null,
+      "incomplete_details": {
+        "reason": "max_output_tokens"
+      },
+      "model": "Qwen3-0.6B",
+      "output": [
+        {
+          "id": "msg_2c607c4856914543aef35c5b3add7f3b",
+          "type": "message",
+          "role": "assistant",
+          "status": "incomplete",
+          "content": [
+            {
+              "type": "output_text",
+              "text": "<think>\nOkay, the",
+              "annotations": [],
+              "logprobs": []
+            }
+          ]
+        }
+      ],
+      "usage": {
+        "input_tokens": 11,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 16
+      },
+      "instructions": null,
+      "max_output_tokens": 5,
+      "max_tool_calls": null,
+      "metadata": {},
+      "parallel_tool_calls": true,
+      "previous_response_id": null,
+      "reasoning": {
+        "effort": null,
+        "summary": null
+      },
+      "service_tier": "default",
+      "store": false,
+      "temperature": null,
+      "text": {
+        "format": {
+          "type": "text"
+        }
+      },
+      "tool_choice": "auto",
+      "tools": [],
+      "top_logprobs": null,
+      "top_p": null,
+      "truncation": "disabled",
+      "user": null,
+      "background": false,
+      "prompt_cache_key": null,
+      "safety_identifier": null
+    }
+  },
+  {
+    "mode": "ordinary",
+    "case": "completion_stream",
+    "status": 200,
+    "worker": [
+      {
+        "path": "/generate",
+        "keys": [
+          "input_ids",
+          "logprob_start_len",
+          "return_logprob",
+          "return_prompt_token_ids",
+          "return_text_in_logprobs",
+          "rid",
+          "routed_experts_start_len",
+          "sampling_params",
+          "stream",
+          "top_logprobs_num"
+        ],
+        "stream": true
+      }
+    ],
+    "code": null,
+    "output": {
+      "sse": "data: {\"id\":\"7a05006335244afc99308c02cbccbef1\",\"object\":\"text_completion\",\"created\":1796300744,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" one\",\"logprobs\":null,\"finish_reason\":null,\"matched_stop\":null}],\"usage\":null}\n\ndata: {\"id\":\"7a05006335244afc99308c02cbccbef1\",\"object\":\"text_completion\",\"created\":1796300744,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\",\",\"logprobs\":null,\"finish_reason\":null,\"matched_stop\":null}],\"usage\":null}\n\ndata: {\"id\":\"7a05006335244afc99308c02cbccbef1\",\"object\":\"text_completion\",\"created\":1796300744,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" one\",\"logprobs\":null,\"finish_reason\":null,\"matched_stop\":null}],\"usage\":null}\n\ndata: {\"id\":\"7a05006335244afc99308c02cbccbef1\",\"object\":\"text_completion\",\"created\":1796300744,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" plus\",\"logprobs\":null,\"finish_reason\":null,\"matched_stop\":null}],\"usage\":null}\n\ndata: {\"id\":\"7a05006335244afc99308c02cbccbef1\",\"object\":\"text_completion\",\"created\":1796300744,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" one\",\"logprobs\":null,\"finish_reason\":\"length\",\"matched_stop\":null}],\"usage\":null}\n\ndata: [DONE]\n\n"
+    }
+  },
+  {
+    "mode": "strict",
+    "case": "completion",
+    "status": 200,
+    "worker": [
+      {
+        "path": "/generate",
+        "keys": [
+          "input_ids",
+          "logprob_start_len",
+          "return_logprob",
+          "return_prompt_token_ids",
+          "return_text_in_logprobs",
+          "rid",
+          "routed_experts_start_len",
+          "sampling_params",
+          "stream",
+          "top_logprobs_num"
+        ],
+        "stream": false
+      }
+    ],
+    "code": null,
+    "output": {
+      "id": "821865f288424cedb33abf55e2ec13c4",
+      "object": "text_completion",
+      "created": 1796300755,
+      "model": "Qwen3-0.6B",
+      "choices": [
+        {
+          "index": 0,
+          "text": " one, one plus one",
+          "logprobs": null,
+          "finish_reason": "length",
+          "matched_stop": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 4,
+        "total_tokens": 9,
+        "completion_tokens": 5,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "metadata": {
+        "weight_version": "default",
+        "weight_versions": [
+          {
+            "version": "default",
+            "start": 0,
+            "end": 5
+          }
+        ]
+      }
+    }
+  },
+  {
+    "mode": "strict",
+    "case": "completion_details",
+    "status": 400,
+    "worker": [],
+    "code": "openai_lowering_failed",
+    "output": {
+      "error": {
+        "type": "invalid_request_error",
+        "code": "openai_lowering_failed",
+        "message": "cannot lower this request to /generate: sglext_output"
+      }
+    }
+  },
+  {
+    "mode": "strict",
+    "case": "chat",
+    "status": 400,
+    "worker": [],
+    "code": "openai_lowering_failed",
+    "output": {
+      "error": {
+        "type": "invalid_request_error",
+        "code": "openai_lowering_failed",
+        "message": "cannot lower this request to /generate: chat_rendering_unverified"
+      }
+    }
+  },
+  {
+    "mode": "strict",
+    "case": "messages",
+    "status": 400,
+    "worker": [],
+    "code": "openai_lowering_failed",
+    "output": {
+      "type": "error",
+      "error": {
+        "type": "invalid_request_error",
+        "message": "cannot lower this request to /generate: chat_rendering_unverified"
+      }
+    }
+  },
+  {
+    "mode": "strict",
+    "case": "responses",
+    "status": 400,
+    "worker": [],
+    "code": "openai_lowering_failed",
+    "output": {
+      "error": {
+        "type": "invalid_request_error",
+        "code": "openai_lowering_failed",
+        "message": "cannot lower this request to /generate: chat_rendering_unverified"
+      }
+    }
+  },
+  {
+    "mode": "strict",
+    "case": "completion_stream",
+    "status": 200,
+    "worker": [
+      {
+        "path": "/generate",
+        "keys": [
+          "input_ids",
+          "logprob_start_len",
+          "return_logprob",
+          "return_prompt_token_ids",
+          "return_text_in_logprobs",
+          "rid",
+          "routed_experts_start_len",
+          "sampling_params",
+          "stream",
+          "top_logprobs_num"
+        ],
+        "stream": true
+      }
+    ],
+    "code": null,
+    "output": {
+      "sse": "data: {\"id\":\"6dbd7f4963fe412e8fd2a8a3bb2fb03c\",\"object\":\"text_completion\",\"created\":1796300755,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" one\",\"logprobs\":null,\"finish_reason\":null,\"matched_stop\":null}],\"usage\":null}\n\ndata: {\"id\":\"6dbd7f4963fe412e8fd2a8a3bb2fb03c\",\"object\":\"text_completion\",\"created\":1796300755,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\",\",\"logprobs\":null,\"finish_reason\":null,\"matched_stop\":null}],\"usage\":null}\n\ndata: {\"id\":\"6dbd7f4963fe412e8fd2a8a3bb2fb03c\",\"object\":\"text_completion\",\"created\":1796300755,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" one\",\"logprobs\":null,\"finish_reason\":null,\"matched_stop\":null}],\"usage\":null}\n\ndata: {\"id\":\"6dbd7f4963fe412e8fd2a8a3bb2fb03c\",\"object\":\"text_completion\",\"created\":1796300755,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" plus\",\"logprobs\":null,\"finish_reason\":null,\"matched_stop\":null}],\"usage\":null}\n\ndata: {\"id\":\"6dbd7f4963fe412e8fd2a8a3bb2fb03c\",\"object\":\"text_completion\",\"created\":1796300755,\"model\":\"Qwen3-0.6B\",\"choices\":[{\"index\":0,\"text\":\" one\",\"logprobs\":null,\"finish_reason\":\"length\",\"matched_stop\":null}],\"usage\":null}\n\ndata: [DONE]\n\n"
+    }
+  }
+]
