@@ -1,0 +1,334 @@
+{
+  "arm": "disabled",
+  "sglang": "11081309e181089e1928371f3b193bf6741a8752",
+  "native_version": "0.3.14",
+  "page": 64,
+  "layers": 8,
+  "page_writes_attempted": 100,
+  "successful_page_writes": 86,
+  "successful_page_bytes": 56537088,
+  "valid_requests": 28,
+  "residency_before": {
+    "disk_only": 93,
+    "memory": 75
+  },
+  "cold_requests": 16,
+  "raw_replica_states_before": {
+    "LOCAL_DISK:COMPLETE": 93,
+    "MEMORY:COMPLETE": 75
+  },
+  "nvme_files_before": [
+    {
+      "name": "rank_0_0_0_0/7357681336424.bucket",
+      "bytes": 5376896
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336421.meta",
+      "bytes": 1075
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336426.meta",
+      "bytes": 1063
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336424.meta",
+      "bytes": 1043
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336419.meta",
+      "bytes": 1057
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336428.bucket",
+      "bytes": 2765726
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336427.bucket",
+      "bytes": 2765726
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336420.meta",
+      "bytes": 1078
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336419.bucket",
+      "bytes": 3810194
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336428.meta",
+      "bytes": 1069
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336423.meta",
+      "bytes": 1060
+    },
+    {
+      "name": "rank_0_0_0_0/.mooncake_local_disk.lock",
+      "bytes": 0
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336422.bucket",
+      "bytes": 3224449
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336421.bucket",
+      "bytes": 2243492
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336425.meta",
+      "bytes": 1069
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336425.bucket",
+      "bytes": 2765726
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336426.bucket",
+      "bytes": 3287960
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336422.meta",
+      "bytes": 1039
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336427.meta",
+      "bytes": 1069
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336423.bucket",
+      "bytes": 3810194
+    },
+    {
+      "name": "rank_0_0_0_0/7357681336420.bucket",
+      "bytes": 1721258
+    }
+  ],
+  "cold": {
+    "seed": 1,
+    "before": {
+      "disk_only": 6
+    },
+    "after": {
+      "disk_only": 6
+    },
+    "raw_before": {
+      "-model_89008af3623fc1c8dcc74c39ffe489008551b77606f9540fd0ea09d8e58aa086_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_89008af3623fc1c8dcc74c39ffe489008551b77606f9540fd0ea09d8e58aa086_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_f30ab2fd5d7a86f0be823193db629e4a7fdba7e36aae002a889ace69e7512971_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_f30ab2fd5d7a86f0be823193db629e4a7fdba7e36aae002a889ace69e7512971_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_084fd38f0b8137db060e19e235c4c7d0f0ef9611f9dadb96b6de60135c98fda7_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_084fd38f0b8137db060e19e235c4c7d0f0ef9611f9dadb96b6de60135c98fda7_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ]
+    },
+    "raw_after": {
+      "-model_89008af3623fc1c8dcc74c39ffe489008551b77606f9540fd0ea09d8e58aa086_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_89008af3623fc1c8dcc74c39ffe489008551b77606f9540fd0ea09d8e58aa086_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_f30ab2fd5d7a86f0be823193db629e4a7fdba7e36aae002a889ace69e7512971_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_f30ab2fd5d7a86f0be823193db629e4a7fdba7e36aae002a889ace69e7512971_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_084fd38f0b8137db060e19e235c4c7d0f0ef9611f9dadb96b6de60135c98fda7_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_084fd38f0b8137db060e19e235c4c7d0f0ef9611f9dadb96b6de60135c98fda7_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ]
+    },
+    "queued": true,
+    "enqueue_ms": 2.683741997316247,
+    "admitted": false,
+    "checks": 247,
+    "elapsed_ms": 1504.1974430023402,
+    "slots": [
+      512,
+      0,
+      0,
+      true
+    ]
+  },
+  "mixed": {
+    "seed": 5,
+    "before": {
+      "disk_only": 5,
+      "memory": 1
+    },
+    "after": {
+      "disk_only": 5,
+      "memory": 1
+    },
+    "raw_before": {
+      "-model_12c9adf380eee3e3fc2ef84a114ce6214074f672bc6b1288f3deac3799be9f6f_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_12c9adf380eee3e3fc2ef84a114ce6214074f672bc6b1288f3deac3799be9f6f_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_982e2952ac4c3f285a42e2888a641592367a73d59f5a6582e256e11f46ff137a_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_982e2952ac4c3f285a42e2888a641592367a73d59f5a6582e256e11f46ff137a_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_27efea31f0b32a34260907bb630e4f639a7bc502646379b493fdf7d212317189_cp0_pp0_k": [
+        [
+          "MEMORY",
+          "COMPLETE"
+        ]
+      ],
+      "-model_27efea31f0b32a34260907bb630e4f639a7bc502646379b493fdf7d212317189_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ]
+    },
+    "raw_after": {
+      "-model_12c9adf380eee3e3fc2ef84a114ce6214074f672bc6b1288f3deac3799be9f6f_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_12c9adf380eee3e3fc2ef84a114ce6214074f672bc6b1288f3deac3799be9f6f_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_982e2952ac4c3f285a42e2888a641592367a73d59f5a6582e256e11f46ff137a_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_982e2952ac4c3f285a42e2888a641592367a73d59f5a6582e256e11f46ff137a_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_27efea31f0b32a34260907bb630e4f639a7bc502646379b493fdf7d212317189_cp0_pp0_k": [
+        [
+          "MEMORY",
+          "COMPLETE"
+        ]
+      ],
+      "-model_27efea31f0b32a34260907bb630e4f639a7bc502646379b493fdf7d212317189_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ]
+    },
+    "queued": true,
+    "enqueue_ms": 1.2819009971281048,
+    "admitted": false,
+    "checks": 245,
+    "elapsed_ms": 1505.4408479991253,
+    "slots": [
+      512,
+      0,
+      0,
+      true
+    ]
+  },
+  "cancel_and_retry": {
+    "seed": 2,
+    "original_queued": true,
+    "retired_handle_ready": true,
+    "enqueue_ms": 1.1898500015377067,
+    "retry_enqueue_ms": 0.5873970003449358,
+    "admitted": false,
+    "checks": 255,
+    "elapsed_ms": 1504.3916120012,
+    "slots": [
+      512,
+      0,
+      0,
+      true
+    ]
+  },
+  "warm_control": {
+    "queued": true,
+    "enqueue_ms": 1.709706997644389,
+    "residency": {
+      "disk_only": 6
+    }
+  },
+  "counter_delta": {},
+  "final_occupancy": [
+    512,
+    0,
+    0,
+    true
+  ],
+  "request_state_at_end": {
+    "wrapped": 0,
+    "native": 0
+  }
+}

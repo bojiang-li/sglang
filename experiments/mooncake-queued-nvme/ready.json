@@ -1,0 +1,451 @@
+{
+  "arm": "ready",
+  "sglang": "11081309e181089e1928371f3b193bf6741a8752",
+  "native_version": "0.3.14",
+  "page": 64,
+  "layers": 8,
+  "page_writes_attempted": 97,
+  "successful_page_writes": 80,
+  "successful_page_bytes": 52592640,
+  "valid_requests": 25,
+  "residency_before": {
+    "disk_only": 93,
+    "memory": 57
+  },
+  "cold_requests": 16,
+  "raw_replica_states_before": {
+    "LOCAL_DISK:COMPLETE": 93,
+    "LOCAL_DISK:COMPLETE|MEMORY:COMPLETE": 48,
+    "MEMORY:COMPLETE": 9
+  },
+  "nvme_files_before": [
+    {
+      "name": "rank_0_0_0_0/7357682573413.meta",
+      "bytes": 1078
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573422.bucket",
+      "bytes": 1721258
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573423.bucket",
+      "bytes": 3287960
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573418.bucket",
+      "bytes": 2765726
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573425.meta",
+      "bytes": 1069
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573416.bucket",
+      "bytes": 4332428
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573421.bucket",
+      "bytes": 2765726
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573418.meta",
+      "bytes": 1069
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573415.meta",
+      "bytes": 1069
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573426.meta",
+      "bytes": 1049
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573420.bucket",
+      "bytes": 2765726
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573424.meta",
+      "bytes": 1066
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573427.bucket",
+      "bytes": 3810194
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573412.bucket",
+      "bytes": 3810194
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573424.bucket",
+      "bytes": 3287960
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573426.bucket",
+      "bytes": 4854662
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573427.meta",
+      "bytes": 1059
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573417.bucket",
+      "bytes": 4791151
+    },
+    {
+      "name": "rank_0_0_0_0/.mooncake_local_disk.lock",
+      "bytes": 0
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573413.bucket",
+      "bytes": 1721258
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573421.meta",
+      "bytes": 1069
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573425.bucket",
+      "bytes": 2765726
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573423.meta",
+      "bytes": 1065
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573422.meta",
+      "bytes": 1078
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573419.meta",
+      "bytes": 1063
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573414.bucket",
+      "bytes": 2765726
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573417.meta",
+      "bytes": 1025
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573416.meta",
+      "bytes": 1052
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573420.meta",
+      "bytes": 1069
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573415.bucket",
+      "bytes": 2765726
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573419.bucket",
+      "bytes": 3287960
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573412.meta",
+      "bytes": 1057
+    },
+    {
+      "name": "rank_0_0_0_0/7357682573414.meta",
+      "bytes": 1069
+    }
+  ],
+  "cold": {
+    "seed": 1,
+    "before": {
+      "disk_only": 6
+    },
+    "after": {
+      "memory": 6
+    },
+    "raw_before": {
+      "-model_89008af3623fc1c8dcc74c39ffe489008551b77606f9540fd0ea09d8e58aa086_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_89008af3623fc1c8dcc74c39ffe489008551b77606f9540fd0ea09d8e58aa086_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_f30ab2fd5d7a86f0be823193db629e4a7fdba7e36aae002a889ace69e7512971_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_f30ab2fd5d7a86f0be823193db629e4a7fdba7e36aae002a889ace69e7512971_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_084fd38f0b8137db060e19e235c4c7d0f0ef9611f9dadb96b6de60135c98fda7_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_084fd38f0b8137db060e19e235c4c7d0f0ef9611f9dadb96b6de60135c98fda7_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ]
+    },
+    "raw_after": {
+      "-model_89008af3623fc1c8dcc74c39ffe489008551b77606f9540fd0ea09d8e58aa086_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ],
+        [
+          "MEMORY",
+          "COMPLETE"
+        ]
+      ],
+      "-model_89008af3623fc1c8dcc74c39ffe489008551b77606f9540fd0ea09d8e58aa086_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ],
+        [
+          "MEMORY",
+          "COMPLETE"
+        ]
+      ],
+      "-model_f30ab2fd5d7a86f0be823193db629e4a7fdba7e36aae002a889ace69e7512971_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ],
+        [
+          "MEMORY",
+          "COMPLETE"
+        ]
+      ],
+      "-model_f30ab2fd5d7a86f0be823193db629e4a7fdba7e36aae002a889ace69e7512971_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ],
+        [
+          "MEMORY",
+          "COMPLETE"
+        ]
+      ],
+      "-model_084fd38f0b8137db060e19e235c4c7d0f0ef9611f9dadb96b6de60135c98fda7_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ],
+        [
+          "MEMORY",
+          "COMPLETE"
+        ]
+      ],
+      "-model_084fd38f0b8137db060e19e235c4c7d0f0ef9611f9dadb96b6de60135c98fda7_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ],
+        [
+          "MEMORY",
+          "COMPLETE"
+        ]
+      ]
+    },
+    "queued": true,
+    "enqueue_ms": 3.0051169997022953,
+    "admitted": true,
+    "checks": 2,
+    "elapsed_ms": 6.41142799941008,
+    "slots": [
+      512,
+      0,
+      0,
+      true
+    ],
+    "layer_wise": {
+      "landed": true,
+      "verified_bytes": 1972224,
+      "native_offload_rpc_reads": 0,
+      "restored_layers": 8
+    },
+    "verified_bytes": 1972224
+  },
+  "mixed": {
+    "seed": 5,
+    "before": {
+      "disk_only": 5,
+      "memory": 1
+    },
+    "after": {
+      "memory": 6
+    },
+    "raw_before": {
+      "-model_12c9adf380eee3e3fc2ef84a114ce6214074f672bc6b1288f3deac3799be9f6f_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_12c9adf380eee3e3fc2ef84a114ce6214074f672bc6b1288f3deac3799be9f6f_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_982e2952ac4c3f285a42e2888a641592367a73d59f5a6582e256e11f46ff137a_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_982e2952ac4c3f285a42e2888a641592367a73d59f5a6582e256e11f46ff137a_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_27efea31f0b32a34260907bb630e4f639a7bc502646379b493fdf7d212317189_cp0_pp0_k": [
+        [
+          "MEMORY",
+          "COMPLETE"
+        ],
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_27efea31f0b32a34260907bb630e4f639a7bc502646379b493fdf7d212317189_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ]
+    },
+    "raw_after": {
+      "-model_12c9adf380eee3e3fc2ef84a114ce6214074f672bc6b1288f3deac3799be9f6f_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ],
+        [
+          "MEMORY",
+          "COMPLETE"
+        ]
+      ],
+      "-model_12c9adf380eee3e3fc2ef84a114ce6214074f672bc6b1288f3deac3799be9f6f_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ],
+        [
+          "MEMORY",
+          "COMPLETE"
+        ]
+      ],
+      "-model_982e2952ac4c3f285a42e2888a641592367a73d59f5a6582e256e11f46ff137a_cp0_pp0_k": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ],
+        [
+          "MEMORY",
+          "COMPLETE"
+        ]
+      ],
+      "-model_982e2952ac4c3f285a42e2888a641592367a73d59f5a6582e256e11f46ff137a_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ],
+        [
+          "MEMORY",
+          "COMPLETE"
+        ]
+      ],
+      "-model_27efea31f0b32a34260907bb630e4f639a7bc502646379b493fdf7d212317189_cp0_pp0_k": [
+        [
+          "MEMORY",
+          "COMPLETE"
+        ],
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ]
+      ],
+      "-model_27efea31f0b32a34260907bb630e4f639a7bc502646379b493fdf7d212317189_cp0_pp0_indexer": [
+        [
+          "LOCAL_DISK",
+          "COMPLETE"
+        ],
+        [
+          "MEMORY",
+          "COMPLETE"
+        ]
+      ]
+    },
+    "queued": true,
+    "enqueue_ms": 0.7667669997317716,
+    "admitted": true,
+    "checks": 2,
+    "elapsed_ms": 5.644548000418581,
+    "slots": [
+      512,
+      0,
+      0,
+      true
+    ],
+    "layer_wise": {
+      "landed": true,
+      "verified_bytes": 1972224,
+      "native_offload_rpc_reads": 0,
+      "restored_layers": 8
+    },
+    "verified_bytes": 1972224
+  },
+  "cancel_and_retry": {
+    "seed": 2,
+    "original_queued": true,
+    "retired_handle_ready": true,
+    "enqueue_ms": 0.9557480007060803,
+    "retry_enqueue_ms": 0.6557570013683289,
+    "admitted": true,
+    "checks": 2,
+    "elapsed_ms": 5.932410000241362,
+    "slots": [
+      512,
+      0,
+      0,
+      true
+    ]
+  },
+  "warm_control": {
+    "queued": false,
+    "enqueue_ms": 0.9369799990963656,
+    "residency": {
+      "memory": 6
+    }
+  },
+  "counter_delta": {
+    "master_promotion_completed_total": 17.0,
+    "master_promotion_completed_bytes_total": 5326848.0
+  },
+  "final_occupancy": [
+    512,
+    0,
+    0,
+    true
+  ],
+  "request_state_at_end": {
+    "wrapped": 0,
+    "native": 0
+  }
+}
