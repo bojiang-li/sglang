@@ -138,7 +138,7 @@ fn after<F>(frames: F, responder: Responder, data: &[u8]) -> Option<(F, Option<R
     }
 }
 
-fn json_response(reply: Reply) -> Response<Body> {
+pub(super) fn json_response(reply: Reply) -> Response<Body> {
     let mut response = Response::new(Body::from(reply.body));
     *response.status_mut() = reply.status.try_into().unwrap_or_default();
     response.headers_mut().insert(

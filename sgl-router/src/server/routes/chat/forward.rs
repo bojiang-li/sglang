@@ -49,6 +49,36 @@ pub(super) async fn forward_request(
     request_started_at: Instant,
     duration: &Arc<RequestDurationGuard>,
 ) -> Result<HttpDispatched, ApiError> {
+    #[cfg(not(feature = "routing"))]
+    if request.responder.is_some() && std::env::var_os("SGLANG_EXPERIMENTAL_LOWERED_GRPC").is_some()
+    {
+        let mut rpc: GenerateRequest = serde_json::from_slice(&request.body)
+            .map_err(|error| ApiError::Internal(error.into()))?;
+        rpc.stream = Some(true);
+        let incremental = workers
+            .prefill
+            .openai_settings()
+            .is_some_and(|settings| settings.incremental_streaming_output);
+        let dispatched = dispatch(
+            Grpc(Arc::new(rpc)),
+            ctx,
+            request,
+            workers,
+            headers,
+            request_started_at,
+            duration,
+        )
+        .await?;
+        let mut response = match dispatched.result {
+            Ok(rpc) => super::native_http::respond(request, rpc, incremental).await?,
+            Err(error) => error.into_response(),
+        };
+        response.extensions_mut().insert(dispatched.log_context);
+        return Ok(HttpDispatched {
+            response,
+            retry_excluding: dispatched.retry_excluding,
+        });
+    }
     let dispatched = dispatch(
         Http,
         ctx,
@@ -363,7 +393,7 @@ impl Transport for Grpc {
                 &leg.headers,
                 &leg.additions,
                 engine_rid,
-                metrics.streaming,
+                self.0.stream.unwrap_or(false),
                 Some(guards),
                 on_first_byte,
                 on_stream_end,

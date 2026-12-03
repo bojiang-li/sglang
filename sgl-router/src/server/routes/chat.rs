@@ -2,6 +2,8 @@
 // SPDX-License-Identifier: Apache-2.0
 
 pub(crate) mod forward;
+#[cfg(not(feature = "routing"))]
+mod native_http;
 mod openai;
 pub(crate) mod preparation;
 use crate::routing::selection::ModelRouting;
