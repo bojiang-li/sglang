@@ -1,0 +1,107 @@
+{
+  "native_client": {
+    "elapsed_ms": 2787.17,
+    "events": [
+      {
+        "kind": "grpc_begin",
+        "at": 12.34,
+        "rid": "edge-009f9d1d47714bbbac151f54bfd394fa",
+        "stream": true,
+        "metadata": [],
+        "max_tokens": 5,
+        "has_input_ids": true
+      },
+      {
+        "kind": "grpc_first",
+        "at": 848.92,
+        "rid": "edge-009f9d1d47714bbbac151f54bfd394fa",
+        "frame_type": "frame",
+        "completion_tokens": 1
+      },
+      {
+        "kind": "grpc_end",
+        "at": 2785.48,
+        "rid": "edge-009f9d1d47714bbbac151f54bfd394fa",
+        "frames": 5,
+        "terminal": true
+      }
+    ],
+    "client": {
+      "n": 5,
+      "request_id": "edge-009f9d1d47714bbbac151f54bfd394fa",
+      "text": " 11, "
+    }
+  },
+  "http_generation_allowed": {
+    "elapsed_ms": 3622.8,
+    "events": [
+      {
+        "kind": "http",
+        "at": 5.97,
+        "route": "/generate",
+        "stream": false,
+        "rid": "351f2f76486d406a8971355ff7d83a9a"
+      }
+    ],
+    "client": {
+      "status": 200,
+      "body": {
+        "id": "351f2f76486d406a8971355ff7d83a9a",
+        "object": "text_completion",
+        "created": 1796302148,
+        "model": "Qwen3-0.6B",
+        "choices": [
+          {
+            "index": 0,
+            "text": " 11, 13,",
+            "logprobs": null,
+            "finish_reason": "length",
+            "matched_stop": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 17,
+          "total_tokens": 25,
+          "completion_tokens": 8,
+          "prompt_tokens_details": null,
+          "reasoning_tokens": 0,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      },
+      "request_id": "0e233ee19db44fa5ab156e648b9ccdac",
+      "router_code": null
+    }
+  },
+  "only_grpc_generation": {
+    "elapsed_ms": 6.22,
+    "events": [
+      {
+        "kind": "http",
+        "at": 4.47,
+        "route": "/generate",
+        "stream": false,
+        "rid": "be1638de62e64af29363a281e1979c98"
+      }
+    ],
+    "client": {
+      "status": 404,
+      "body": {
+        "error": "HTTP generation is disabled on the experiment relay"
+      },
+      "request_id": "e28d77f5d3eb43f3bf3e9de6b82681a9",
+      "router_code": null
+    }
+  }
+}

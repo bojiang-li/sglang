@@ -1,0 +1,389 @@
+{
+  "native_client": {
+    "elapsed_ms": 1976.69,
+    "events": [
+      {
+        "kind": "grpc_begin",
+        "at": 12.17,
+        "rid": "edge-41b12803b4394134b567a27871fffc97",
+        "stream": true,
+        "metadata": [],
+        "max_tokens": 5,
+        "has_input_ids": true
+      },
+      {
+        "kind": "grpc_first",
+        "at": 556.65,
+        "rid": "edge-41b12803b4394134b567a27871fffc97",
+        "frame_type": "frame",
+        "completion_tokens": 1
+      },
+      {
+        "kind": "grpc_end",
+        "at": 1975.5,
+        "rid": "edge-41b12803b4394134b567a27871fffc97",
+        "frames": 5,
+        "terminal": true
+      }
+    ],
+    "client": {
+      "n": 5,
+      "request_id": "edge-41b12803b4394134b567a27871fffc97",
+      "text": " 11, "
+    }
+  },
+  "http_generation_allowed": {
+    "elapsed_ms": 3198.46,
+    "events": [
+      {
+        "kind": "grpc_begin",
+        "at": 3.38,
+        "rid": "97104f107ca4454cb617cb655181e8d5",
+        "stream": true,
+        "metadata": [
+          [
+            "x-request-id",
+            "b605b5f0f5d04ba6a08f58b6db73f9e0"
+          ]
+        ],
+        "max_tokens": 8,
+        "has_input_ids": true
+      },
+      {
+        "kind": "grpc_first",
+        "at": 278.57,
+        "rid": "97104f107ca4454cb617cb655181e8d5",
+        "frame_type": "frame",
+        "completion_tokens": 1
+      },
+      {
+        "kind": "grpc_end",
+        "at": 3195.66,
+        "rid": "97104f107ca4454cb617cb655181e8d5",
+        "frames": 8,
+        "terminal": true
+      }
+    ],
+    "client": {
+      "status": 200,
+      "body": {
+        "id": "97104f107ca4454cb617cb655181e8d5",
+        "object": "text_completion",
+        "created": 1796302457,
+        "model": "Qwen3-0.6B",
+        "choices": [
+          {
+            "index": 0,
+            "text": " 11, 13,",
+            "logprobs": null,
+            "finish_reason": "length",
+            "matched_stop": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 17,
+          "total_tokens": 25,
+          "completion_tokens": 8,
+          "prompt_tokens_details": null,
+          "reasoning_tokens": 0,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      },
+      "request_id": "b605b5f0f5d04ba6a08f58b6db73f9e0",
+      "router_code": null
+    }
+  },
+  "only_grpc_generation": {
+    "elapsed_ms": 3698.12,
+    "events": [
+      {
+        "kind": "grpc_begin",
+        "at": 5.34,
+        "rid": "15da34232c254dc28ccd8a61ea1236b9",
+        "stream": true,
+        "metadata": [
+          [
+            "x-request-id",
+            "223218b62bf74cf290b7accad99b4f75"
+          ]
+        ],
+        "max_tokens": 8,
+        "has_input_ids": true
+      },
+      {
+        "kind": "grpc_first",
+        "at": 481.75,
+        "rid": "15da34232c254dc28ccd8a61ea1236b9",
+        "frame_type": "frame",
+        "completion_tokens": 1
+      },
+      {
+        "kind": "grpc_end",
+        "at": 3695.96,
+        "rid": "15da34232c254dc28ccd8a61ea1236b9",
+        "frames": 8,
+        "terminal": true
+      }
+    ],
+    "client": {
+      "status": 200,
+      "body": {
+        "id": "15da34232c254dc28ccd8a61ea1236b9",
+        "object": "text_completion",
+        "created": 1796302461,
+        "model": "Qwen3-0.6B",
+        "choices": [
+          {
+            "index": 0,
+            "text": " 11, 13,",
+            "logprobs": null,
+            "finish_reason": "length",
+            "matched_stop": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 17,
+          "total_tokens": 25,
+          "completion_tokens": 8,
+          "prompt_tokens_details": null,
+          "reasoning_tokens": 0,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      },
+      "request_id": "223218b62bf74cf290b7accad99b4f75",
+      "router_code": null
+    }
+  },
+  "http_sse_client": {
+    "elapsed_ms": 3722.41,
+    "events": [
+      {
+        "kind": "grpc_begin",
+        "at": 4.93,
+        "rid": "f414fbdd860242c8ae3967da8802c3fd",
+        "stream": true,
+        "metadata": [],
+        "max_tokens": 8,
+        "has_input_ids": true
+      },
+      {
+        "kind": "grpc_first",
+        "at": 477.26,
+        "rid": "f414fbdd860242c8ae3967da8802c3fd",
+        "frame_type": "frame",
+        "completion_tokens": 1
+      },
+      {
+        "kind": "grpc_end",
+        "at": 3721.24,
+        "rid": "f414fbdd860242c8ae3967da8802c3fd",
+        "frames": 8,
+        "terminal": true
+      }
+    ],
+    "client": {
+      "status": 200,
+      "done": true,
+      "text": " 11, 13,",
+      "first_ms": 479.44
+    }
+  },
+  "sse_disconnect": {
+    "elapsed_ms": 2398.22,
+    "events": [
+      {
+        "kind": "grpc_begin",
+        "at": 5.44,
+        "rid": "17404621714a468fa46df1bef91c831f",
+        "stream": true,
+        "metadata": [],
+        "max_tokens": 96,
+        "has_input_ids": true
+      },
+      {
+        "kind": "grpc_first",
+        "at": 494.28,
+        "rid": "17404621714a468fa46df1bef91c831f",
+        "frame_type": "frame",
+        "completion_tokens": 1
+      },
+      {
+        "kind": "grpc_end",
+        "at": 502.57,
+        "rid": "17404621714a468fa46df1bef91c831f",
+        "frames": 1,
+        "terminal": false
+      },
+      {
+        "kind": "grpc_begin",
+        "at": 511.64,
+        "rid": "5fd22edb3edd4fe795505747e4fc1cf8",
+        "stream": true,
+        "metadata": [
+          [
+            "x-request-id",
+            "3bb7e1237e3f4eb9ad04e338fd1691e0"
+          ]
+        ],
+        "max_tokens": 2,
+        "has_input_ids": true
+      },
+      {
+        "kind": "abort",
+        "at": 514.27,
+        "rid": "17404621714a468fa46df1bef91c831f",
+        "matched": false
+      },
+      {
+        "kind": "grpc_first",
+        "at": 1921.06,
+        "rid": "5fd22edb3edd4fe795505747e4fc1cf8",
+        "frame_type": "frame",
+        "completion_tokens": 1
+      },
+      {
+        "kind": "grpc_end",
+        "at": 2395.59,
+        "rid": "5fd22edb3edd4fe795505747e4fc1cf8",
+        "frames": 2,
+        "terminal": true
+      }
+    ],
+    "client": {
+      "released_before_recovery": true,
+      "explicit_cleanup_matched": false,
+      "probe_status": 200,
+      "probe_ms": 1895.09,
+      "rid": "17404621714a468fa46df1bef91c831f"
+    }
+  },
+  "buffered_disconnect_after_gateway_first": {
+    "elapsed_ms": 2417.54,
+    "events": [
+      {
+        "kind": "grpc_begin",
+        "at": 4.99,
+        "rid": "485b6f8979a843478fd3e8f9bc0cbae4",
+        "stream": true,
+        "metadata": [],
+        "max_tokens": 96,
+        "has_input_ids": true
+      },
+      {
+        "kind": "grpc_first",
+        "at": 484.8,
+        "rid": "485b6f8979a843478fd3e8f9bc0cbae4",
+        "frame_type": "frame",
+        "completion_tokens": 1
+      },
+      {
+        "kind": "grpc_end",
+        "at": 487.06,
+        "rid": "485b6f8979a843478fd3e8f9bc0cbae4",
+        "frames": 1,
+        "terminal": false
+      },
+      {
+        "kind": "abort",
+        "at": 496.46,
+        "rid": "485b6f8979a843478fd3e8f9bc0cbae4",
+        "matched": false
+      },
+      {
+        "kind": "grpc_begin",
+        "at": 499.69,
+        "rid": "f7d41f6589ce47f4821aa6ffc9b9b1a5",
+        "stream": true,
+        "metadata": [
+          [
+            "x-request-id",
+            "231d41b60f8b4157accd3499901b4e1c"
+          ]
+        ],
+        "max_tokens": 2,
+        "has_input_ids": true
+      },
+      {
+        "kind": "grpc_first",
+        "at": 1932.45,
+        "rid": "f7d41f6589ce47f4821aa6ffc9b9b1a5",
+        "frame_type": "frame",
+        "completion_tokens": 1
+      },
+      {
+        "kind": "grpc_end",
+        "at": 2414.85,
+        "rid": "f7d41f6589ce47f4821aa6ffc9b9b1a5",
+        "frames": 2,
+        "terminal": true
+      }
+    ],
+    "client": {
+      "released_before_recovery": true,
+      "explicit_cleanup_matched": false,
+      "probe_status": 200,
+      "probe_ms": 1929.61,
+      "rid": "485b6f8979a843478fd3e8f9bc0cbae4"
+    }
+  },
+  "gateway_unavailable_before_first": {
+    "elapsed_ms": 7.24,
+    "events": [
+      {
+        "kind": "grpc_begin",
+        "at": 5.09,
+        "rid": "310b28594d4648e9b587efa2878a3731",
+        "stream": true,
+        "metadata": [
+          [
+            "x-request-id",
+            "26a17a3e214946dcbf8a23b10d796eca"
+          ]
+        ],
+        "max_tokens": 8,
+        "has_input_ids": true
+      },
+      {
+        "kind": "fault_before_worker",
+        "at": 5.1,
+        "rid": "310b28594d4648e9b587efa2878a3731"
+      }
+    ],
+    "client": {
+      "status": 502,
+      "body": {
+        "error": {
+          "type": "server_error",
+          "code": "upstream_grpc_status",
+          "message": "controlled relay outage before generation"
+        }
+      },
+      "request_id": "26a17a3e214946dcbf8a23b10d796eca",
+      "router_code": "upstream_grpc_status"
+    }
+  }
+}

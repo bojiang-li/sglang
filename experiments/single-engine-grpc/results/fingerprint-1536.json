@@ -1,0 +1,110 @@
+{
+  "context_length": 1536,
+  "digest": "6d80ad97c293feed195f2bbb5a7ccd0e3a7dacc3881045b4ada32fc2effdbb87",
+  "matching": {
+    "status": "OK",
+    "frames": [
+      {
+        "text": " ",
+        "ids": [
+          220
+        ],
+        "ntoks": 1
+      },
+      {
+        "text": " 1",
+        "ids": [
+          220,
+          16
+        ],
+        "ntoks": 2
+      },
+      {
+        "text": " 11",
+        "ids": [
+          220,
+          16,
+          16
+        ],
+        "ntoks": 3
+      },
+      {
+        "text": " 11,",
+        "ids": [
+          220,
+          16,
+          16,
+          11
+        ],
+        "ntoks": 4
+      }
+    ],
+    "elapsed_ms": 2222.28,
+    "metric_delta": {
+      "sglang:generation_tokens_total": 4.0,
+      "sglang:num_requests_total": 1.0
+    }
+  },
+  "old_deployment": {
+    "status": "FAILED_PRECONDITION",
+    "message": "Caller and worker render fingerprints differ",
+    "status_proto_code": 9,
+    "error_info": [
+      {
+        "reason": "RENDER_FINGERPRINT_MISMATCH",
+        "domain": "sglang.api.v1",
+        "metadata": {}
+      }
+    ],
+    "frames": [],
+    "elapsed_ms": 3.89,
+    "metric_delta": {
+      "sglang:generation_tokens_total": 0.0,
+      "sglang:num_requests_total": 0.0
+    }
+  },
+  "matching_after_rejection": {
+    "status": "OK",
+    "frames": [
+      {
+        "text": " ",
+        "ids": [
+          220
+        ],
+        "ntoks": 1
+      },
+      {
+        "text": " 1",
+        "ids": [
+          220,
+          16
+        ],
+        "ntoks": 2
+      },
+      {
+        "text": " 11",
+        "ids": [
+          220,
+          16,
+          16
+        ],
+        "ntoks": 3
+      },
+      {
+        "text": " 11,",
+        "ids": [
+          220,
+          16,
+          16,
+          11
+        ],
+        "ntoks": 4
+      }
+    ],
+    "elapsed_ms": 2020.27,
+    "metric_delta": {
+      "sglang:generation_tokens_total": 4.0,
+      "sglang:num_requests_total": 1.0
+    }
+  }
+}

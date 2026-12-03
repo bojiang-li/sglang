@@ -1,0 +1,163 @@
+{
+  "native_unary": {
+    "elapsed_s": 3.21431,
+    "coordinator_metrics_delta": {
+      "llm_d_coordinator_request_total": 1.0,
+      "llm_d_coordinator_upstream_request_total": 1.0
+    },
+    "result": [
+      {
+        "ms": 3213.48,
+        "text": " 11, 13",
+        "ids": [
+          220,
+          16,
+          16,
+          11,
+          220,
+          16,
+          18
+        ],
+        "ntoks": 7,
+        "finish": "length"
+      }
+    ]
+  },
+  "native_stream": {
+    "elapsed_s": 3.0339,
+    "coordinator_metrics_delta": {
+      "llm_d_coordinator_request_total": 1.0,
+      "llm_d_coordinator_request_ttft_seconds_sum": 0.44051,
+      "llm_d_coordinator_request_ttft_seconds_count": 1.0,
+      "llm_d_coordinator_upstream_request_total": 1.0
+    },
+    "result": [
+      {
+        "ms": 442.07,
+        "text": " ",
+        "ids": [
+          220
+        ],
+        "ntoks": 1,
+        "finish": null
+      },
+      {
+        "ms": 870.8,
+        "text": "1",
+        "ids": [
+          16
+        ],
+        "ntoks": 2,
+        "finish": null
+      },
+      {
+        "ms": 1304.85,
+        "text": "1",
+        "ids": [
+          16
+        ],
+        "ntoks": 3,
+        "finish": null
+      },
+      {
+        "ms": 1732.17,
+        "text": ",",
+        "ids": [
+          11
+        ],
+        "ntoks": 4,
+        "finish": null
+      },
+      {
+        "ms": 2165.86,
+        "text": " ",
+        "ids": [
+          220
+        ],
+        "ntoks": 5,
+        "finish": null
+      },
+      {
+        "ms": 2595.2,
+        "text": "1",
+        "ids": [
+          16
+        ],
+        "ntoks": 6,
+        "finish": null
+      },
+      {
+        "ms": 3033.72,
+        "text": "3",
+        "ids": [
+          18
+        ],
+        "ntoks": 7,
+        "finish": "length"
+      }
+    ]
+  },
+  "buffered_http": {
+    "elapsed_s": 4.28372,
+    "coordinator_metrics_delta": {
+      "llm_d_coordinator_request_total": 1.0,
+      "llm_d_coordinator_request_ttft_seconds_sum": 0.43801,
+      "llm_d_coordinator_request_ttft_seconds_count": 1.0,
+      "llm_d_coordinator_upstream_request_total": 1.0
+    },
+    "result": {
+      "status": 200,
+      "data": {
+        "id": "d57dc558bf45437b9a59c9c7317971e2",
+        "object": "text_completion",
+        "created": 1796303164,
+        "model": "Qwen3-0.6B",
+        "choices": [
+          {
+            "index": 0,
+            "text": " 11, 13, 1",
+            "logprobs": null,
+            "finish_reason": "length",
+            "matched_stop": null
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 17,
+          "total_tokens": 27,
+          "completion_tokens": 10,
+          "prompt_tokens_details": null,
+          "reasoning_tokens": 0,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "metadata": {
+          "weight_version": "default",
+          "weight_versions": [
+            {
+              "version": "default",
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      },
+      "x-request-id": "949728f1b2d94901a7c0549d60db8647"
+    }
+  },
+  "stream_http": {
+    "elapsed_s": 4.21924,
+    "coordinator_metrics_delta": {
+      "llm_d_coordinator_request_total": 1.0,
+      "llm_d_coordinator_request_ttft_seconds_sum": 0.4422,
+      "llm_d_coordinator_request_ttft_seconds_count": 1.0,
+      "llm_d_coordinator_upstream_request_total": 1.0
+    },
+    "result": {
+      "status": 200,
+      "first_s": 0.44825,
+      "done": true,
+      "text": " 11, 13, 1"
+    }
+  }
+}

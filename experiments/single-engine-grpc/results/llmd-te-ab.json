@@ -1,0 +1,178 @@
+{
+  "upstream_c_core": {
+    "status": "UNAVAILABLE",
+    "detail": "internal error (request_id: a5bc37ed-e019-4b03-a1e1-91eb5d13d3a0)",
+    "rid": "upstream_c_core-0cfc15b4360142228ab62b1e95ea6da7",
+    "grpcio_events": []
+  },
+  "fixed_c_core": {
+    "status": "OK",
+    "frames": 5,
+    "tokens": 5,
+    "first_ms": 996.04,
+    "last_ms": 2483.3,
+    "rid": "fixed_c_core-25fc809ddbbc4cb79b496795a51d8d28",
+    "grpcio_events": [
+      {
+        "kind": "grpc_begin",
+        "at": 22861.556668757,
+        "rid": "fixed_c_core-25fc809ddbbc4cb79b496795a51d8d28",
+        "stream": true,
+        "metadata": [
+          [
+            "x-request-id",
+            "5d766579-63dc-4dd7-92db-3f4f15092abf"
+          ]
+        ],
+        "max_tokens": 5,
+        "has_input_ids": false
+      },
+      {
+        "kind": "grpc_first",
+        "at": 22862.540720924,
+        "rid": "fixed_c_core-25fc809ddbbc4cb79b496795a51d8d28",
+        "frame_type": "frame",
+        "completion_tokens": 1
+      },
+      {
+        "kind": "grpc_end",
+        "at": 22864.028448035,
+        "rid": "fixed_c_core-25fc809ddbbc4cb79b496795a51d8d28",
+        "frames": 5,
+        "terminal": true
+      }
+    ]
+  },
+  "fixed_tonic": {
+    "status": "OK",
+    "frames": 5,
+    "tokens": 5,
+    "first_ms": 380.79,
+    "last_ms": 1851.53,
+    "rid": "fixed_tonic-039998774ea543698e40dc52966a9371",
+    "grpcio_events": []
+  },
+  "fixed_real_loopback_cancel": {
+    "first": {
+      "kind": "grpc_first",
+      "at": 22873.676778376,
+      "rid": "6dbd4ff664ca42c99cb99e5644243117",
+      "frame_type": "frame",
+      "completion_tokens": 1
+    },
+    "end": {
+      "kind": "grpc_end",
+      "at": 22873.68488882,
+      "rid": "6dbd4ff664ca42c99cb99e5644243117",
+      "frames": 1,
+      "terminal": false
+    },
+    "worker_stop_observed_ms_after_disconnect": 7.82,
+    "probe_status": 200,
+    "probe": {
+      "id": "8468c37d2cc2455d80fa694bed5bd29a",
+      "object": "text_completion",
+      "created": 1796303571,
+      "model": "Qwen3-0.6B",
+      "choices": [
+        {
+          "index": 0,
+          "text": " 1",
+          "logprobs": null,
+          "finish_reason": "length",
+          "matched_stop": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 17,
+        "total_tokens": 19,
+        "completion_tokens": 2,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "metadata": {
+        "weight_version": "default",
+        "weight_versions": [
+          {
+            "version": "default",
+            "start": 0,
+            "end": 2
+          }
+        ]
+      }
+    },
+    "events": [
+      {
+        "kind": "grpc_begin",
+        "at": 22872.740072328,
+        "rid": "6dbd4ff664ca42c99cb99e5644243117",
+        "stream": true,
+        "metadata": [
+          [
+            "x-request-id",
+            "815024c8-b55e-484b-9626-abcd5d14334d"
+          ]
+        ],
+        "max_tokens": 80,
+        "has_input_ids": true
+      },
+      {
+        "kind": "grpc_first",
+        "at": 22873.676778376,
+        "rid": "6dbd4ff664ca42c99cb99e5644243117",
+        "frame_type": "frame",
+        "completion_tokens": 1
+      },
+      {
+        "kind": "grpc_end",
+        "at": 22873.68488882,
+        "rid": "6dbd4ff664ca42c99cb99e5644243117",
+        "frames": 1,
+        "terminal": false
+      },
+      {
+        "kind": "abort",
+        "at": 22873.689754303,
+        "rid": "6dbd4ff664ca42c99cb99e5644243117",
+        "matched": false
+      },
+      {
+        "kind": "grpc_begin",
+        "at": 22873.695200861,
+        "rid": "8468c37d2cc2455d80fa694bed5bd29a",
+        "stream": true,
+        "metadata": [
+          [
+            "x-request-id",
+            "44729d86-175e-4550-b215-dad1e467dbfd"
+          ]
+        ],
+        "max_tokens": 2,
+        "has_input_ids": true
+      },
+      {
+        "kind": "grpc_first",
+        "at": 22875.126291481,
+        "rid": "8468c37d2cc2455d80fa694bed5bd29a",
+        "frame_type": "frame",
+        "completion_tokens": 1
+      },
+      {
+        "kind": "grpc_end",
+        "at": 22875.588326489,
+        "rid": "8468c37d2cc2455d80fa694bed5bd29a",
+        "frames": 2,
+        "terminal": true
+      }
+    ],
+    "metrics": {
+      "llm_d_coordinator_request_total": 2.0,
+      "llm_d_coordinator_request_ttft_seconds_sum": 2.375594488,
+      "llm_d_coordinator_request_ttft_seconds_count": 2.0,
+      "llm_d_coordinator_upstream_request_total": 2.0
+    }
+  }
+}

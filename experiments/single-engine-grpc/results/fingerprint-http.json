@@ -1,0 +1,119 @@
+{
+  "matching": {
+    "request_id": "c0423d40d19f422287894b3afe94a147",
+    "traceparent": "00-487bf1ff12b9408c8b43ea5f6a079f6d-0e0191f30bac49f7-01",
+    "status": 200,
+    "code": null,
+    "json": {
+      "id": "75dbfe565f6246b7bb04b9cde0de7645",
+      "object": "text_completion",
+      "created": 1796304167,
+      "model": "Qwen3-0.6B",
+      "choices": [
+        {
+          "index": 0,
+          "text": " 11,",
+          "logprobs": null,
+          "finish_reason": "length",
+          "matched_stop": null
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 17,
+        "total_tokens": 21,
+        "completion_tokens": 4,
+        "prompt_tokens_details": null,
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "metadata": {
+        "weight_version": "default",
+        "weight_versions": [
+          {
+            "version": "default",
+            "start": 0,
+            "end": 4
+          }
+        ]
+      }
+    },
+    "elapsed_ms": 1653.34,
+    "events": [
+      {
+        "kind": "grpc_begin",
+        "at": 10.67,
+        "rid": "75dbfe565f6246b7bb04b9cde0de7645",
+        "stream": true,
+        "metadata": [
+          [
+            "traceparent",
+            "00-487bf1ff12b9408c8b43ea5f6a079f6d-0e0191f30bac49f7-01"
+          ],
+          [
+            "x-request-id",
+            "c0423d40d19f422287894b3afe94a147"
+          ]
+        ],
+        "max_tokens": 4,
+        "has_input_ids": true
+      },
+      {
+        "kind": "grpc_first",
+        "at": 521.53,
+        "rid": "75dbfe565f6246b7bb04b9cde0de7645",
+        "frame_type": "frame",
+        "completion_tokens": 1
+      },
+      {
+        "kind": "grpc_end",
+        "at": 1641.97,
+        "rid": "75dbfe565f6246b7bb04b9cde0de7645",
+        "frames": 4,
+        "terminal": true
+      }
+    ]
+  },
+  "old_deployment": {
+    "request_id": "2355bc0965f344fabe6ea32116aeaaf2",
+    "traceparent": "00-879f4a109374412b97eec466a9d0bb94-372abc65054e43fe-01",
+    "status": 400,
+    "code": "upstream_grpc_status",
+    "json": {
+      "error": {
+        "type": "invalid_request_error",
+        "code": "upstream_grpc_status",
+        "message": "Caller and worker render fingerprints differ"
+      }
+    },
+    "elapsed_ms": 9.77,
+    "events": [
+      {
+        "kind": "grpc_begin",
+        "at": 3.09,
+        "rid": "bcdf1428818747a4b4e8557fb2f6a9c9",
+        "stream": true,
+        "metadata": [
+          [
+            "traceparent",
+            "00-879f4a109374412b97eec466a9d0bb94-372abc65054e43fe-01"
+          ],
+          [
+            "x-request-id",
+            "2355bc0965f344fabe6ea32116aeaaf2"
+          ]
+        ],
+        "max_tokens": 4,
+        "has_input_ids": true
+      },
+      {
+        "kind": "grpc_end",
+        "at": 7.5,
+        "rid": "bcdf1428818747a4b4e8557fb2f6a9c9",
+        "frames": 0,
+        "terminal": false
+      }
+    ]
+  }
+}

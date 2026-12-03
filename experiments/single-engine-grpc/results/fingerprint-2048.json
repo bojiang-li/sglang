@@ -1,0 +1,48 @@
+{
+  "context_length": 2048,
+  "digest": "b8f0752780d2c934ca39fffac73034f2e51d755893d5043f1de1bb771b80c16e",
+  "matching": {
+    "status": "OK",
+    "frames": [
+      {
+        "text": " ",
+        "ids": [
+          220
+        ],
+        "ntoks": 1
+      },
+      {
+        "text": " 1",
+        "ids": [
+          220,
+          16
+        ],
+        "ntoks": 2
+      },
+      {
+        "text": " 11",
+        "ids": [
+          220,
+          16,
+          16
+        ],
+        "ntoks": 3
+      },
+      {
+        "text": " 11,",
+        "ids": [
+          220,
+          16,
+          16,
+          11
+        ],
+        "ntoks": 4
+      }
+    ],
+    "elapsed_ms": 3078.03,
+    "metric_delta": {
+      "sglang:generation_tokens_total": 4.0,
+      "sglang:num_requests_total": 1.0
+    }
+  }
+}
