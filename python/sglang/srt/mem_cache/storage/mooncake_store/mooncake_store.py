@@ -768,6 +768,7 @@ class MooncakeStore(HiCacheStorage, MooncakeBaseStore):
                         f"Failed to parse device_name as JSON: {device_name}"
                     )
                     device_name = ""
+            ssd_prefetch_enabled = False
             if self.config.standalone_storage:
                 if not isinstance(mem_pool.allocator, MooncakeHostTensorAllocator):
                     raise RuntimeError(
@@ -861,6 +862,7 @@ class MooncakeStore(HiCacheStorage, MooncakeBaseStore):
                         global_segment_size=per_rank_global_segment_size,
                         setup_kwargs=setup_kwargs,
                     )
+                    ssd_prefetch_enabled = self.config.enable_ssd_prefetch
                 else:
                     use_config_dict = transfer_engine is None and (
                         self.config.enable_ssd_prefetch
@@ -895,6 +897,7 @@ class MooncakeStore(HiCacheStorage, MooncakeBaseStore):
                             )
                         try:
                             ret_code = self.store.setup(setup_dict)
+                            ssd_prefetch_enabled = self.config.enable_ssd_prefetch
                         except TypeError:
                             logger.warning(
                                 "The installed Mooncake version does not support "
@@ -941,6 +944,8 @@ class MooncakeStore(HiCacheStorage, MooncakeBaseStore):
                 raise RuntimeError(
                     f"Failed to setup Mooncake store, error code: {ret_code}"
                 )
+            if not ssd_prefetch_enabled:
+                self._prefetch_exist_options = None
             logger.info("Mooncake store setup successfully.")
 
             self.local_rank = storage_config.tp_rank
@@ -2276,7 +2281,7 @@ class MooncakeStore(HiCacheStorage, MooncakeBaseStore):
 
     def filter_pending_memory_keys(self, key_strs: List[str]) -> List[str]:
         """Return the subset of ``key_strs`` still waiting on DRAM promotion."""
-        if not key_strs or self.store is None:
+        if not key_strs or self.store is None or self._prefetch_exist_options is None:
             return []
         try:
             replica_map = self.store.batch_get_replica_desc(key_strs)

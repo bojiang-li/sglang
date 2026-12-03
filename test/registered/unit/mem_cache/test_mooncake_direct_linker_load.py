@@ -4,6 +4,7 @@ import threading
 import time
 import unittest
 from concurrent.futures import ThreadPoolExecutor, TimeoutError, wait
+from types import SimpleNamespace
 from unittest.mock import patch
 
 from sglang.srt.mem_cache.hicache_storage import (
@@ -584,6 +585,21 @@ class TestMooncakeStoreMemoryPrefetch(CustomTestCase):
                 self.assertEqual(calls["exist"][-1][1], ())
                 self.assertNotIn("r2", linker.pending_prefetches)
 
+    def test_disk_hits_are_ready_without_native_prefetch(self):
+        key = "model_p0_tp0_cp0_pp0_k"
+        linker, calls = self._make_linker_with_storage(
+            {key: [_FakeReplicaDesc(memory=False, status=self.COMPLETE)]}
+        )
+        transfers = [
+            PoolTransfer(name=PoolName.KV, keys=["p0"]),
+            PoolTransfer(name=PoolName.SWA, keys=["p0"]),
+        ]
+
+        self.assertEqual(linker.lookup("disk", transfers, prefetch=True), [1])
+        self.assertEqual(linker.prefetch_status("disk"), PrefetchStatus.READY)
+        self.assertEqual(calls["exist"][0][1], ())
+        self.assertEqual(calls["replicas"], [])
+
     def test_evicted_or_failed_replicas_do_not_block_and_lifecycle_cleans_up(self):
         """Evicted or terminal-failed keys must report READY instead of stalling admission."""
         k0 = "model_p0_tp0_cp0_pp0_k"
@@ -592,7 +608,9 @@ class TestMooncakeStoreMemoryPrefetch(CustomTestCase):
             k0: [],
             k1: [_FakeReplicaDesc(memory=False, status=self.FAILED)],
         }
-        linker, _ = self._make_linker_with_storage(replicas)
+        linker, _ = self._make_linker_with_storage(
+            replicas, exist_options_cls=SimpleNamespace
+        )
         linker.storage.batch_exists_v2 = (
             lambda keys, expanded, prefetch_to_memory=False: PoolTransferResult(
                 2, {PoolName.KV: 2}, [1, 2]
