@@ -1,0 +1,41 @@
+[
+  {
+    "case": "existing_enospc",
+    "published_after_failed_write": {
+      "first_fastfile-enospc-test_0_1.bin": 2097152
+    },
+    "reported_after_failed_write": 0,
+    "published_after_next_write": {
+      "next_fastfile-enospc-test_0_1.bin": 8388608,
+      "first_fastfile-enospc-test_0_1.bin": 2097152
+    },
+    "reported_after_next_write": 8388608,
+    "cap": 8388608,
+    "payloads_verified": true
+  },
+  {
+    "case": "new_enospc",
+    "published_after_failed_write": {},
+    "reported_after_failed_write": 0,
+    "published_after_next_write": {
+      "next_fastfile-enospc-test_0_1.bin": 8388608
+    },
+    "reported_after_next_write": 8388608,
+    "cap": 8388608,
+    "payloads_verified": true
+  },
+  {
+    "case": "after_rename",
+    "published_after_failed_write": {
+      "first_fastfile-enospc-test_0_1.bin": 6291456
+    },
+    "reported_after_failed_write": 0,
+    "published_after_next_write": {
+      "next_fastfile-enospc-test_0_1.bin": 8388608,
+      "first_fastfile-enospc-test_0_1.bin": 6291456
+    },
+    "reported_after_next_write": 8388608,
+    "cap": 8388608,
+    "payloads_verified": true
+  }
+]
