@@ -1,0 +1,310 @@
+{
+  "main": [
+    {
+      "scenario": "both_unwritten",
+      "capacity": 16777216,
+      "floor": 6291456,
+      "free_after": 4194304,
+      "under_floor": 2097152,
+      "first_ok": true,
+      "second_ok": true,
+      "first_bytes_verified": true,
+      "second_bytes_verified": true,
+      "victim_exists": null,
+      "pages": [
+        [
+          "first_lab-fast-file_0_1.bin",
+          6291456
+        ],
+        [
+          "other_lab-fast-file_0_1.bin",
+          6291456
+        ]
+      ],
+      "before_second_free": 16777216,
+      "before_adopt_accounted": 6291456,
+      "before_second_accounted": 6291456,
+      "after_second_free": 10485760
+    },
+    {
+      "scenario": "flushed_before_commit",
+      "capacity": 16777216,
+      "floor": 6291456,
+      "free_after": 7340032,
+      "under_floor": 0,
+      "first_ok": true,
+      "second_ok": true,
+      "first_bytes_verified": true,
+      "second_bytes_verified": true,
+      "victim_exists": true,
+      "pages": [
+        [
+          "first_lab-fast-file_0_1.bin",
+          4194304
+        ],
+        [
+          "other_lab-fast-file_0_1.bin",
+          2097152
+        ],
+        [
+          "victim_lab-fast-file_0_1.bin",
+          3145728
+        ]
+      ],
+      "before_second_free": 9437184,
+      "before_adopt_accounted": 7340032,
+      "before_second_accounted": 7340032,
+      "after_second_free": 7340032
+    },
+    {
+      "scenario": "read_adopts_external",
+      "capacity": 16777216,
+      "floor": 5242880,
+      "free_after": 4194304,
+      "under_floor": 1048576,
+      "first_ok": true,
+      "second_ok": true,
+      "first_bytes_verified": true,
+      "second_bytes_verified": true,
+      "victim_exists": null,
+      "pages": [
+        [
+          "first_lab-fast-file_0_1.bin",
+          6291456
+        ],
+        [
+          "other_lab-fast-file_0_1.bin",
+          6291456
+        ]
+      ],
+      "before_second_free": 15728640,
+      "before_adopt_accounted": 6291456,
+      "before_second_accounted": 1048576,
+      "after_second_free": 9437184
+    }
+  ],
+  "pr50536": [
+    {
+      "scenario": "both_unwritten",
+      "capacity": 16777216,
+      "floor": 6291456,
+      "free_after": 10485760,
+      "under_floor": 0,
+      "first_ok": true,
+      "second_ok": false,
+      "first_bytes_verified": true,
+      "second_bytes_verified": null,
+      "victim_exists": null,
+      "pages": [
+        [
+          "first_lab-fast-file_0_1.bin",
+          6291456
+        ]
+      ],
+      "before_second_free": 16777216,
+      "before_adopt_accounted": 6291456,
+      "before_second_accounted": 6291456,
+      "after_second_free": 16777216
+    },
+    {
+      "scenario": "flushed_before_commit",
+      "capacity": 16777216,
+      "floor": 6291456,
+      "free_after": 10485760,
+      "under_floor": 0,
+      "first_ok": true,
+      "second_ok": true,
+      "first_bytes_verified": true,
+      "second_bytes_verified": true,
+      "victim_exists": false,
+      "pages": [
+        [
+          "first_lab-fast-file_0_1.bin",
+          4194304
+        ],
+        [
+          "other_lab-fast-file_0_1.bin",
+          2097152
+        ]
+      ],
+      "before_second_free": 9437184,
+      "before_adopt_accounted": 7340032,
+      "before_second_accounted": 7340032,
+      "after_second_free": 10485760
+    },
+    {
+      "scenario": "read_adopts_external",
+      "capacity": 16777216,
+      "floor": 5242880,
+      "free_after": 4194304,
+      "under_floor": 1048576,
+      "first_ok": true,
+      "second_ok": true,
+      "first_bytes_verified": true,
+      "second_bytes_verified": true,
+      "victim_exists": null,
+      "pages": [
+        [
+          "first_lab-fast-file_0_1.bin",
+          6291456
+        ],
+        [
+          "other_lab-fast-file_0_1.bin",
+          6291456
+        ]
+      ],
+      "before_second_free": 15728640,
+      "before_adopt_accounted": 6291456,
+      "before_second_accounted": 1048576,
+      "after_second_free": 9437184
+    }
+  ],
+  "pr50563": [
+    {
+      "scenario": "both_unwritten",
+      "capacity": 16777216,
+      "floor": 6291456,
+      "free_after": 10485760,
+      "under_floor": 0,
+      "first_ok": true,
+      "second_ok": false,
+      "first_bytes_verified": true,
+      "second_bytes_verified": null,
+      "victim_exists": null,
+      "pages": [
+        [
+          "first_lab-fast-file_0_1.bin",
+          6291456
+        ]
+      ],
+      "before_second_free": 16777216,
+      "before_adopt_accounted": 6291456,
+      "before_second_accounted": 6291456,
+      "after_second_free": 16777216
+    },
+    {
+      "scenario": "flushed_before_commit",
+      "capacity": 16777216,
+      "floor": 6291456,
+      "free_after": 10485760,
+      "under_floor": 0,
+      "first_ok": true,
+      "second_ok": true,
+      "first_bytes_verified": true,
+      "second_bytes_verified": true,
+      "victim_exists": false,
+      "pages": [
+        [
+          "first_lab-fast-file_0_1.bin",
+          4194304
+        ],
+        [
+          "other_lab-fast-file_0_1.bin",
+          2097152
+        ]
+      ],
+      "before_second_free": 9437184,
+      "before_adopt_accounted": 7340032,
+      "before_second_accounted": 7340032,
+      "after_second_free": 10485760
+    },
+    {
+      "scenario": "read_adopts_external",
+      "capacity": 16777216,
+      "floor": 5242880,
+      "free_after": 4194304,
+      "under_floor": 1048576,
+      "first_ok": true,
+      "second_ok": true,
+      "first_bytes_verified": true,
+      "second_bytes_verified": true,
+      "victim_exists": null,
+      "pages": [
+        [
+          "first_lab-fast-file_0_1.bin",
+          6291456
+        ],
+        [
+          "other_lab-fast-file_0_1.bin",
+          6291456
+        ]
+      ],
+      "before_second_free": 15728640,
+      "before_adopt_accounted": 6291456,
+      "before_second_accounted": 1048576,
+      "after_second_free": 9437184
+    }
+  ],
+  "pr51950": [
+    {
+      "scenario": "both_unwritten",
+      "capacity": 16777216,
+      "floor": 6291456,
+      "free_after": 10485760,
+      "under_floor": 0,
+      "first_ok": true,
+      "second_ok": false,
+      "first_bytes_verified": true,
+      "second_bytes_verified": null,
+      "victim_exists": null,
+      "pages": [
+        [
+          "first_lab-fast-file_0_1.bin",
+          6291456
+        ]
+      ],
+      "before_second_free": 16777216,
+      "before_adopt_accounted": 6291456,
+      "before_second_accounted": 6291456,
+      "after_second_free": 16777216
+    },
+    {
+      "scenario": "flushed_before_commit",
+      "capacity": 16777216,
+      "floor": 6291456,
+      "free_after": 10485760,
+      "under_floor": 0,
+      "first_ok": true,
+      "second_ok": true,
+      "first_bytes_verified": true,
+      "second_bytes_verified": true,
+      "victim_exists": false,
+      "pages": [
+        [
+          "first_lab-fast-file_0_1.bin",
+          4194304
+        ],
+        [
+          "other_lab-fast-file_0_1.bin",
+          2097152
+        ]
+      ],
+      "before_second_free": 9437184,
+      "before_adopt_accounted": 7340032,
+      "before_second_accounted": 7340032,
+      "after_second_free": 10485760
+    },
+    {
+      "scenario": "read_adopts_external",
+      "capacity": 16777216,
+      "floor": 5242880,
+      "free_after": 10485760,
+      "under_floor": 0,
+      "first_ok": true,
+      "second_ok": false,
+      "first_bytes_verified": true,
+      "second_bytes_verified": null,
+      "victim_exists": null,
+      "pages": [
+        [
+          "first_lab-fast-file_0_1.bin",
+          6291456
+        ]
+      ],
+      "before_second_free": 15728640,
+      "before_adopt_accounted": 6291456,
+      "before_second_accounted": 6291456,
+      "after_second_free": 15728640
+    }
+  ]
+}
