@@ -1,0 +1,21 @@
+{
+  "revision": "upstream",
+  "role": "v1",
+  "native_pool": "MHATokenToKVPoolHost",
+  "native_layout": "page_first_direct",
+  "actual_cache_bytes": 2637824,
+  "tokens": 23,
+  "pages": 3,
+  "page_size": 8,
+  "hits": [
+    true,
+    true,
+    true
+  ],
+  "middle_missing": [
+    true,
+    false,
+    true
+  ],
+  "sha256": "c725518f818628af6884698d58c90e34a04347466233a4ccf629c8c7ac94b204"
+}

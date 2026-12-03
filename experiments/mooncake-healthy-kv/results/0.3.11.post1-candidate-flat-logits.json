@@ -1,0 +1,9 @@
+{
+  "storage_output": "0.3.11.post1-candidate-flat.bin",
+  "restored_bytes": 2637824,
+  "cache_sha256": "c725518f818628af6884698d58c90e34a04347466233a4ccf629c8c7ac94b204",
+  "logits_sha256": "c80936ee9a906f256b06fd943067425965652c81973432aa9393e9a9d3cc5c90",
+  "full_argmax": 576,
+  "resumed_argmax": 576,
+  "full_vs_resumed_max_abs": 0.0
+}
