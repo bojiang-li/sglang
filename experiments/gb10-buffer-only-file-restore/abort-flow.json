@@ -1,0 +1,50 @@
+{
+  "device_read_limit": "259:0 rbps=67108864 wbps=max riops=max wiops=max",
+  "trigger_rbytes": 146800640,
+  "rbytes_before_abort": 147587072,
+  "elapsed_before_abort": 2.1607837659976212,
+  "frames_received_before_abort": 0,
+  "abort_response": "",
+  "abort_ack_seconds": 2.1629891530028544,
+  "interrupted": {
+    "status": 200,
+    "seconds": 2.16377336000005,
+    "frames": [
+      {
+        "s": 2.1637591199978488,
+        "tokens": 0,
+        "finish": {
+          "type": "abort",
+          "message": "Abort in waiting queue"
+        },
+        "error": null
+      }
+    ]
+  },
+  "io_after_abort": 147587072,
+  "flush": "Cache flushed.\nPlease check backend logs for more details. (When there are running or waiting requests, the operation will not be performed.)",
+  "recovery": {
+    "tokens": [
+      220,
+      19,
+      24,
+      17,
+      21,
+      13,
+      576,
+      6176
+    ],
+    "text": " 4926. The green",
+    "first_token_seconds": 0.28088430799834896,
+    "seconds": 0.4956626079947455,
+    "cached_tokens": 2048,
+    "source": {
+      "device": 0,
+      "host": 0,
+      "storage": 2048,
+      "storage_backend": "HiCacheFile"
+    },
+    "first_generated_event_tokens": 1
+  },
+  "recovery_tokens_match": true
+}

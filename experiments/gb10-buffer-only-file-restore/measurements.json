@@ -1,0 +1,414 @@
+{
+  "environment": {
+    "device": "NVIDIA GB10",
+    "weights": "Qwen/Qwen3-0.6B",
+    "checkpoint_revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "image": "nvcr.io/nvidia/ai-dynamo/sglang-runtime@sha256:a6abb7a89dd71906facc88023d6f47bba4f58157722a71838a48b56577f93e26",
+    "sglang_kernel": {
+      "writer": "0.4.10",
+      "base": "0.4.10",
+      "candidate": "0.4.10",
+      "streamref": "0.4.11",
+      "stream": "0.4.11"
+    },
+    "modern_kernel_arm64_sha256": "32e7f6fb918cc737c8874413b1662d657f7579e199f5f7bc72cd92abf0ab67a0",
+    "source": {
+      "writer": "9fe1dbb805877d50f1b405b5e220dad374346826",
+      "base": "9fe1dbb805877d50f1b405b5e220dad374346826",
+      "candidate": "d288626c391d6679cacf4eb3153599f50b5b7333",
+      "streamref": "019002c47bfcf1422c42f8c029be8595e2f9e535",
+      "stream": "87fb245bd436f582b60d740b54d7aeeab47d1bc7"
+    }
+  },
+  "stages": {
+    "writer": {
+      "requests": [
+        {
+          "label": "fits",
+          "tokens": [
+            220,
+            18,
+            16,
+            23,
+            22,
+            13,
+            576,
+            1372
+          ],
+          "text": " 3187. The number",
+          "prompt_tokens": 513,
+          "cached_tokens": 0,
+          "cached_tokens_details": null,
+          "finish_reason": {
+            "type": "length",
+            "length": 8
+          },
+          "request_seconds": 50.67117183400114,
+          "first_token_seconds": 50.44712794999941,
+          "first_generated_event_tokens": 1,
+          "cgroup_io_delta": {
+            "rbytes": 564748288,
+            "wbytes": 320700416
+          }
+        },
+        {
+          "label": "oversized",
+          "tokens": [
+            220,
+            19,
+            24,
+            17,
+            21,
+            13,
+            576,
+            6176
+          ],
+          "text": " 4926. The green",
+          "prompt_tokens": 2049,
+          "cached_tokens": 0,
+          "cached_tokens_details": null,
+          "finish_reason": {
+            "type": "length",
+            "length": 8
+          },
+          "request_seconds": 0.448914810003771,
+          "first_token_seconds": 0.24826280300476355,
+          "first_generated_event_tokens": 1,
+          "cgroup_io_delta": {
+            "rbytes": 0,
+            "wbytes": 0
+          }
+        }
+      ],
+      "expected_input_pages": 160,
+      "input_data_bytes": 293601280,
+      "all_file_checksums_match_writer": true
+    },
+    "base": {
+      "requests": [
+        {
+          "label": "fits",
+          "tokens": [
+            220,
+            18,
+            16,
+            23,
+            22,
+            13,
+            576,
+            1372
+          ],
+          "text": " 3187. The number",
+          "prompt_tokens": 513,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+            "device": 0,
+            "host": 0,
+            "storage": 512,
+            "storage_backend": "HiCacheFile"
+          },
+          "finish_reason": {
+            "type": "length",
+            "length": 8
+          },
+          "request_seconds": 47.886139041002025,
+          "first_token_seconds": 47.675174342999526,
+          "first_generated_event_tokens": 1,
+          "cgroup_io_delta": {
+            "rbytes": 61321216,
+            "wbytes": 19021824
+          }
+        },
+        {
+          "label": "oversized",
+          "tokens": [
+            220,
+            19,
+            24,
+            17,
+            21,
+            13,
+            576,
+            6176
+          ],
+          "text": " 4926. The green",
+          "prompt_tokens": 2049,
+          "cached_tokens": 0,
+          "cached_tokens_details": null,
+          "finish_reason": {
+            "type": "length",
+            "length": 8
+          },
+          "request_seconds": 0.41335611500107916,
+          "first_token_seconds": 0.22575635399698513,
+          "first_generated_event_tokens": 1,
+          "cgroup_io_delta": {
+            "rbytes": 0,
+            "wbytes": 0
+          }
+        }
+      ],
+      "expected_input_pages": 160,
+      "input_data_bytes": 293601280,
+      "all_file_checksums_match_writer": true,
+      "file_residency": {
+        "files": 160,
+        "kernel_pages": 71680,
+        "resident_before": 71680,
+        "resident_after": 0,
+        "system_page_bytes": 4096
+      }
+    },
+    "candidate": {
+      "requests": [
+        {
+          "label": "fits",
+          "tokens": [
+            220,
+            18,
+            16,
+            23,
+            22,
+            13,
+            576,
+            1372
+          ],
+          "text": " 3187. The number",
+          "prompt_tokens": 513,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+            "device": 0,
+            "host": 0,
+            "storage": 512,
+            "storage_backend": "HiCacheFile"
+          },
+          "finish_reason": {
+            "type": "length",
+            "length": 8
+          },
+          "request_seconds": 45.591562848996546,
+          "first_token_seconds": 45.38988685300137,
+          "first_generated_event_tokens": 1,
+          "cgroup_io_delta": {
+            "rbytes": 58720256,
+            "wbytes": 5545984
+          }
+        },
+        {
+          "label": "oversized",
+          "tokens": [
+            220,
+            19,
+            24,
+            17,
+            21,
+            13,
+            576,
+            6176
+          ],
+          "text": " 4926. The green",
+          "prompt_tokens": 2049,
+          "cached_tokens": 928,
+          "cached_tokens_details": {
+            "device": 0,
+            "host": 0,
+            "storage": 928,
+            "storage_backend": "HiCacheFile"
+          },
+          "finish_reason": {
+            "type": "length",
+            "length": 8
+          },
+          "request_seconds": 0.641170544004126,
+          "first_token_seconds": 0.4618445870000869,
+          "first_generated_event_tokens": 1,
+          "cgroup_io_delta": {
+            "rbytes": 106430464,
+            "wbytes": 0
+          }
+        }
+      ],
+      "expected_input_pages": 160,
+      "input_data_bytes": 293601280,
+      "all_file_checksums_match_writer": true,
+      "file_residency": {
+        "files": 160,
+        "kernel_pages": 71680,
+        "resident_before": 71680,
+        "resident_after": 0,
+        "system_page_bytes": 4096
+      }
+    },
+    "streamref": {
+      "requests": [
+        {
+          "label": "fits",
+          "tokens": [
+            220,
+            18,
+            16,
+            23,
+            22,
+            13,
+            576,
+            1372
+          ],
+          "text": " 3187. The number",
+          "prompt_tokens": 513,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+            "device": 0,
+            "host": 0,
+            "storage": 512,
+            "storage_backend": "HiCacheFile"
+          },
+          "finish_reason": {
+            "type": "length",
+            "length": 8,
+            "ignored_stop": null
+          },
+          "request_seconds": 49.94507136600441,
+          "first_token_seconds": 49.72620083900256,
+          "first_generated_event_tokens": 1,
+          "cgroup_io_delta": {
+            "rbytes": 59289600,
+            "wbytes": 20631552
+          }
+        },
+        {
+          "label": "oversized",
+          "tokens": [
+            220,
+            19,
+            24,
+            17,
+            21,
+            13,
+            576,
+            6176
+          ],
+          "text": " 4926. The green",
+          "prompt_tokens": 2049,
+          "cached_tokens": 0,
+          "cached_tokens_details": null,
+          "finish_reason": {
+            "type": "length",
+            "length": 8,
+            "ignored_stop": null
+          },
+          "request_seconds": 0.43239916599850403,
+          "first_token_seconds": 0.23016866500256583,
+          "first_generated_event_tokens": 1,
+          "cgroup_io_delta": {
+            "rbytes": 0,
+            "wbytes": 0
+          }
+        }
+      ],
+      "expected_input_pages": 160,
+      "input_data_bytes": 293601280,
+      "all_file_checksums_match_writer": true,
+      "file_residency": {
+        "files": 160,
+        "kernel_pages": 71680,
+        "resident_before": 71680,
+        "resident_after": 0,
+        "system_page_bytes": 4096
+      }
+    },
+    "stream": {
+      "requests": [
+        {
+          "label": "fits",
+          "tokens": [
+            220,
+            18,
+            16,
+            23,
+            22,
+            13,
+            576,
+            1372
+          ],
+          "text": " 3187. The number",
+          "prompt_tokens": 513,
+          "cached_tokens": 512,
+          "cached_tokens_details": {
+            "device": 0,
+            "host": 0,
+            "storage": 512,
+            "storage_backend": "HiCacheFile"
+          },
+          "finish_reason": {
+            "type": "length",
+            "length": 8,
+            "ignored_stop": null
+          },
+          "request_seconds": 46.780373615001736,
+          "first_token_seconds": 46.54957227400155,
+          "first_generated_event_tokens": 1,
+          "cgroup_io_delta": {
+            "rbytes": 58720256,
+            "wbytes": 19746816
+          }
+        },
+        {
+          "label": "oversized",
+          "tokens": [
+            220,
+            19,
+            24,
+            17,
+            21,
+            13,
+            576,
+            6176
+          ],
+          "text": " 4926. The green",
+          "prompt_tokens": 2049,
+          "cached_tokens": 2048,
+          "cached_tokens_details": {
+            "device": 0,
+            "host": 0,
+            "storage": 2048,
+            "storage_backend": "HiCacheFile"
+          },
+          "finish_reason": {
+            "type": "length",
+            "length": 8,
+            "ignored_stop": null
+          },
+          "request_seconds": 0.7198743629996898,
+          "first_token_seconds": 0.4921282970026368,
+          "first_generated_event_tokens": 1,
+          "cgroup_io_delta": {
+            "rbytes": 234881024,
+            "wbytes": 0
+          }
+        }
+      ],
+      "expected_input_pages": 160,
+      "input_data_bytes": 293601280,
+      "all_file_checksums_match_writer": true,
+      "file_residency": {
+        "files": 160,
+        "kernel_pages": 71680,
+        "resident_before": 71680,
+        "resident_after": 0,
+        "system_page_bytes": 4096
+      }
+    }
+  },
+  "stage_capacities": {
+    "base": {
+      "host_tokens": 1040,
+      "device_tokens": 4096,
+      "load_budget_page_aligned": 928
+    },
+    "candidate": {
+      "host_tokens": 1040,
+      "device_tokens": 4096,
+      "load_budget_page_aligned": 928
+    }
+  }
+}

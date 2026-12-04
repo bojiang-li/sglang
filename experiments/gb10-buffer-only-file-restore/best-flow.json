@@ -1,0 +1,64 @@
+{
+  "limit": "259:0 rbps=67108864 wbps=max riops=max wiops=max",
+  "threshold": 146800640,
+  "rbytes_at_release": 147587072,
+  "release_seconds": 2.2414043600001605,
+  "target_already_finished": false,
+  "blocker_already_finished": false,
+  "blocker_generated_at_release": 63,
+  "release_reply": "",
+  "target": {
+    "tokens": [
+      220,
+      19,
+      24,
+      17,
+      21,
+      13,
+      576,
+      6176
+    ],
+    "text": " 4926. The green",
+    "first_token_seconds": 2.4269159180039424,
+    "elapsed": 2.629923377004161,
+    "cached_tokens": 1216,
+    "source": {
+      "device": 1216,
+      "host": 0,
+      "storage": 0,
+      "storage_backend": "HiCacheFile"
+    },
+    "first_frame_tokens": 1
+  },
+  "blocker_finish": [
+    65,
+    {
+      "type": "abort",
+      "message": "Aborted",
+      "status_code": null,
+      "err_type": null
+    }
+  ],
+  "target_reference_match": true,
+  "io_delta_after": 167641088,
+  "flush": "Cache flushed.\nPlease check backend logs for more details. (When there are running or waiting requests, the operation will not be performed.)",
+  "next": {
+    "tokens": [
+      220,
+      18,
+      16,
+      23,
+      22,
+      13,
+      576,
+      1372
+    ],
+    "text": " 3187. The number",
+    "first_token_seconds": 0.11161557299783453,
+    "elapsed": 0.3111844969971571,
+    "cached_tokens": 0,
+    "source": null,
+    "first_frame_tokens": 1
+  },
+  "next_reference_match": true
+}
